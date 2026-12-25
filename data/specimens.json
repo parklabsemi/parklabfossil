@@ -17,7 +17,11 @@
   "desc": "이 삼엽충이 묻힌 중국 후난성의 발랑층은 지금 고생물학계에서 가장 주목받는 지층 중 하나입니다. 2026년 같은 발랑층에서 약 5억 1,200만 년 전의 '화위안 생물군'이 보고되었는데, 153종의 동물 가운데 59%가 신종이었습니다. 이 생물군은 지구 최초의 대멸종으로 꼽히는 '신스크 사건' 직후, 생명이 회복해 가던 바다를 보여줍니다. 창가스피스 엘롱가타는 그 바다에서 가장 흔했던 삼엽충입니다. 이 표본의 가장 큰 특징은 손톱보다 작은 크기입니다. 창가스피스는 발랑층에서 워낙 풍부하게 산출되어, 갓 마디가 생기기 시작한 어린 개체부터 성체까지의 성장 과정이 연속적으로 복원된 드문 삼엽충입니다. 삼엽충은 탈피하며 자랄 때마다 가슴마디를 하나씩 늘렸고, 이 종의 성체는 17개의 가슴마디를 가집니다. 작은 몸 안에 새겨진 마디의 수는, 5억 년 전 한 생명이 어디까지 자라 있었는지를 알려주는 나이테와 같습니다.",
   "locality": "Balang Fm., Hunan, China",
   "size": "5.9 × 6.0 mm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "The most common trilobite in the seas that followed a mass extinction 512 million years ago.\nThe number of thoracic segments in its tiny body works like a growth ring.",
+   "desc": "The Balang Formation of Hunan, China, where this trilobite was buried, is now one of the most closely watched rock units in paleontology. In 2026 the same formation yielded the Huayuan biota, about 512 million years old, in which 59% of the 153 animal species were new to science. The biota records seas recovering just after the Sinsk event, counted as Earth's first mass extinction. Changaspis elongata was the most common trilobite in those seas. This specimen's most striking feature is its size, smaller than a fingernail. Changaspis is so abundant in the Balang Formation that its whole growth series, from juveniles just forming their first segments to adults, has been reconstructed, which is rare among trilobites. Trilobites added a thoracic segment each time they molted, and adults of this species have 17. The segment count in this small body is like a growth ring, showing how far one animal had grown 500 million years ago."
+  }
  },
  {
   "code": "PL-C-012",
@@ -44,9 +48,14 @@
   "videos": [
    {
     "id": "W3AdJs3jg_o",
-    "cap": "심피수루스 삼엽충 전신 복원도"
+    "cap": "심피수루스 삼엽충 전신 복원도",
+    "cap_en": "Reconstruction of Symphysurus"
    }
-  ]
+  ],
+  "en": {
+   "summary": "An Ordovician trilobite whose smooth, rounded body was built for burrowing into mud.\nIt even preserves a pair of long antennae, which are lost in most trilobite fossils.",
+   "desc": "Symphysurus is a distinctive trilobite that flourished in the Early Ordovician. Its smooth, rounded outline gives it an unusually geometric, almost modern look among trilobites. The head shield is close to semicircular and very smooth. The eyes are fairly large and crescent-shaped, and the cheeks lack spines, so the corners are rounded. The thorax usually has eight segments, clearly separated but with smooth surfaces free of rough tubercles. The central axial lobe is relatively wide compared with the pleural lobes on either side. The tail shield is large and smooth, nearly mirroring the head. Such an extremely smooth head and tail are thought to be an evolutionary answer to reducing friction while burrowing into sediment or swimming.\n\nThe flat, smooth, spineless body was ideal for slipping into mud or fine sand. Symphysurus most likely lived on the sea floor and filtered organic matter from the sediment. The rocks of that time were muddy, shale-like bottoms in very murky water. Because sight alone could not find food or avoid predators, it probably followed smells and faint vibrations with its antennae. When attacked by predators such as the large cephalopods of the day, it could roll itself into a perfect ball. With head and tail almost the same size and equally smooth, the enrolled body would have formed a nearly seamless sphere.\n\nMoroccan specimens are typically replaced by yellow-brown or red iron minerals, which make the curves of the smooth shell stand out. Most trilobite fossils keep only the hard exoskeleton, but this Symphysurus is an extremely rare case with a pair of long antennae clearly preserved."
+  }
  },
  {
   "code": "PL-C-021",
@@ -65,18 +74,24 @@
    "img/PL-C-021-4.jpg",
    {
     "src": "img/PL-C-021-5.jpg",
-    "cap": "비 대칭적인 몸체를 지닌 코투르노시스티스"
+    "cap": "비 대칭적인 몸체를 지닌 코투르노시스티스",
+    "cap_en": "Cothurnocystis, with its asymmetrical body"
    },
    {
     "src": "img/PL-C-021-6.jpg",
-    "cap": "오기기누스 삼엽충 전신 복원도"
+    "cap": "오기기누스 삼엽충 전신 복원도",
+    "cap_en": "Reconstruction of Ogyginus"
    }
   ],
   "summary": "넓고 평평한 몸으로 진흙 바닥을 기어 다니던 오르도비스기 삼엽충입니다.\n비대칭 몸체를 가진 독특한 극피동물 코투르노시스티스 2마리와 함께 보존되었습니다.",
   "desc": "오기기누스는 아사푸스목 삼엽충의 전형적인 특징인 넓고 평평한 타원형 몸체를 가집니다. 이는 바다 밑 부드러운 진흙 위에서 몸무게를 분산하며 이동하기에 유리한 구조였음을 보여줍니다. 머리와 꼬리의 크기가 거의 같은 등미형(isopygous) 구조이며, 특히 꼬리에는 부채꼴 모양의 뚜렷한 마디가 발달해 있습니다. 삼엽충 옆에는 불가사리, 성게와 같은 극피동물에 속하는 코투르노시스티스(Cothurnocystis) 2마리가 함께 보존되어 있습니다.\n\n이러한 코투르노시스티스는 대칭형 몸을 가진 일반적인 극피동물과 달리, 비대칭적인 몸체를 가진 것이 특징입니다. 두 생물이 한 판에서 함께 발견되었다는 것은 이들이 같은 진흙 바닥에서 함께 살았음을 보여줍니다. 삼엽충은 바닥을 기어 다니며 유기물을 먹고, 코투르노시스티스는 몸에 난 구멍으로 물을 걸러 먹는 여과 섭식자였던 것으로 여겨져, 각자의 방식으로 같은 환경을 나누어 살았을 것입니다.",
   "locality": "Fezouata Fm., Zagora, Morocco",
   "size": "9 cm, 12.3 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "An Ordovician trilobite that crawled over muddy sea floors on its broad, flat body.\nIt is preserved together with two Cothurnocystis, unusual asymmetrical echinoderms.",
+   "desc": "Ogyginus has the broad, flat oval body typical of asaphid trilobites, a shape suited to spreading its weight while moving over soft mud. Its head and tail are nearly the same size (isopygous), and the tail carries clear, fan-shaped segments. Beside the trilobite are two Cothurnocystis, members of the echinoderms, the group that includes starfish and sea urchins.\n\nUnlike most echinoderms, which are symmetrical, Cothurnocystis has an asymmetrical body. Finding both animals on one slab shows that they lived on the same muddy bottom. The trilobite crawled along eating organic matter, while Cothurnocystis is thought to have filtered water through openings in its body, so each shared the same habitat in its own way."
+  }
  },
  {
   "code": "PL-C-008-A",
@@ -93,18 +108,24 @@
    "img/PL-C-008-A-2.jpg",
    {
     "src": "img/PL-C-008-A-3.jpg",
-    "cap": "강원도 태백 구문소"
+    "cap": "강원도 태백 구문소",
+    "cap_en": "Gumunso, Taebaek, Gangwon Province"
    },
    {
     "src": "img/PL-C-008-A-4.jpg",
-    "cap": "계곡에서 발견할 수 있는 바실리엘라 삼엽충"
+    "cap": "계곡에서 발견할 수 있는 바실리엘라 삼엽충",
+    "cap_en": "Basiliella trilobites can be found in the valley"
    }
   ],
   "summary": "1934년 처음 기재된 한국 오르도비스기 직운산층의 대표 삼엽충입니다.\n국내 박물관이 소장했던 표본으로 한국 고생물학의 역사를 함께 간직하고 있습니다.",
   "desc": "국내 박물관이 소장했던 이 삼엽충 화석은 한국 지질학 연구에서 학술적·역사적으로 매우 상징적인 의미를 지니는 대형 삼엽충입니다. 1934년 일본의 고생물학자 고바야시 데이이치(Kobayashi) 교수가 처음 기재했으며, 한국의 대표적인 오르도비스기 지층인 조선누층군 태백층군 직운산층(Jigunsan Formation)을 대표하는 핵심 종입니다.\n\n직운산층에서 발견되는 대형 개체는 30 cm에 육박합니다. 큰 덩치와 단단하고 깊게 갈라진 하구판(hypostome, 입 부분을 덮는 판)을 고려할 때, 해저 바닥을 기어 다니며 느린 무척추동물을 사냥하거나 사체를 뜯어 먹는 상위 포식자 또는 청소부 역할을 했을 것으로 추정됩니다.\n\n또한 심피수루스와 마찬가지로 뺨 가시가 발달하지 않고 머리 외곽선이 둥급니다. 이는 큰 몸으로 진흙 바닥을 이동하거나, 위험할 때 몸을 마는 방어 행동을 할 때 걸리적거리는 돌기를 최소화하기 위한 적응으로 해석됩니다. 이 표본의 산출지인 태백 일대는 천연기념물 '태백 구문소 전기고생대 지층 및 하식지형'이 있을 만큼 한반도 고생대 연구의 중심지입니다.\n\n구문소에서 태백고생대자연사박물관으로 이어지는 계곡을 따라 걸으면, 수억 년의 세월이 켜켜이 쌓인 지층을 직접 볼 수 있습니다. 이 화석이 나오는 직운산층은 퇴적 입자가 고운 흑색 셰일로 이루어져 있으며, 당시 바닥이 유기물이 풍부하고 산소가 적은 점토질 환경이었음을 보여주는 증거가 됩니다.",
   "locality": "Jigunsan Fm., Taebaek, Korea",
   "size": "11 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A signature trilobite of Korea's Ordovician Jigunsan Formation, first described in 1934.\nOnce held by a Korean museum, it carries part of the history of Korean paleontology.",
+   "desc": "Formerly held by a Korean museum, this large trilobite has deep scientific and historical significance for Korean geology. It was first described in 1934 by the Japanese paleontologist Teiichi Kobayashi and is a key species of the Jigunsan Formation (Taebaek Group, Joseon Supergroup), one of Korea's representative Ordovician units.\n\nLarge individuals from the Jigunsan Formation reach nearly 30 cm. Given its size and its strong, deeply forked hypostome (the plate covering the mouth), it probably crawled over the sea floor as a top predator of slow invertebrates or as a scavenger.\n\nLike Symphysurus, it lacks cheek spines and has a rounded head outline. This is read as an adaptation that kept projections to a minimum while moving a large body over mud or rolling up in defense. The Taebaek area where this specimen was found is the center of Paleozoic research on the Korean Peninsula, home to the natural monument 'Gumunso Early Paleozoic Strata and Fluvial Landforms in Taebaek.'\n\nWalking the valley from Gumunso to the Taebaek Paleozoic Natural History Museum, you can see strata built up over hundreds of millions of years. The Jigunsan Formation consists of fine-grained black shale, evidence that the sea floor was a clay-rich setting with plenty of organic matter and little oxygen."
+  }
  },
  {
   "code": "PL-C-008-B",
@@ -124,7 +145,11 @@
   "desc": "이 삼엽충은 바실리엘라(PL-C-008-A)와 함께 오르도비스기 중기 한반도의 바다를 대표하는 대형 삼엽충으로, 머리부터 꼬리까지 전신이 온전히 보존된 매우 드문 표본입니다. 1934년 일본의 고생물학자 고바야시 데이이치(Kobayashi) 교수가 바실리엘라와 같은 해에 처음 기재했으며, 1988년 한국 연구자들의 재검토를 거쳐 오늘날의 분류로 정리되었습니다. 아사푸스과(Asaphidae)에 속하는 이 종은 조선누층군 태백층군 직운산층(Jigunsan Formation)의 핵심 종으로, 태백층군의 삼엽충 화석대 하나에 '돌레로바실리쿠스대'라는 이름을 남길 만큼 이 시대를 상징합니다. 길쭉한 꼬리방패에는 10개 안팎의 늑골이 새겨져 있는데, 이는 다른 지역의 비슷한 삼엽충과 이 종을 구별하는 중요한 단서가 됩니다. 같은 진흙 바닥을 공유했던 두 대형 삼엽충이 어떻게 먹이와 공간을 나누어 살았는지는, 직운산층 생태계를 이해하는 흥미로운 질문으로 남아 있습니다.\n\n이 표본의 산출지인 태백 일대는 한반도에서 고생대 바다의 흔적이 가장 잘 남아 있는 곳입니다. 직운산층은 퇴적 입자가 고운 흑색 셰일로 이루어져 있어, 당시 바닥이 유기물이 풍부하고 산소가 적은 점토질 환경이었음을 보여줍니다. 당시 한반도는 곤드와나 대륙 주변의 북중국 지괴에 속해 있었습니다. 최근 이 지층에서는 그때까지 북아메리카에서만 알려졌던 바다나리 무리가 발견되었고, 미얀마의 오르도비스기 삼엽충 꼬리 화석이 이 종과 비교되기도 합니다. 4억 6천만 년 전 한반도의 바다가 먼 대륙의 바다와 이어져 있었음을 보여주는 장면들입니다.\n\n삼엽충은 자라면서 허물을 벗었고, 죽은 뒤에는 몸이 쉽게 머리, 가슴, 꼬리로 흩어졌습니다. 그래서 직운산층의 돌레로바실리쿠스는 대부분 흩어진 머리나 꼬리 파편으로만 발견되며, 연구 문헌에 실린 표본들도 상당수가 이러한 부분 화석입니다. 몸 전체가 한 덩어리로 남은 이 표본은, 파편으로만 알려진 한반도 오르도비스기 바다의 주인공이 실제로 어떤 모습이었는지를 온전히 보여줍니다. 이 표본은 1980~1990년대에 제작된 액자에 담겨 전해져 왔으며, 한국 연구자들이 이 종을 다시 연구하던 바로 그 시기의 흔적을 함께 간직하고 있습니다.",
   "locality": "Jigunsan Fm., Taebaek, Korea",
   "size": "11 cm",
-  "rest": ""
+  "rest": "",
+  "en": {
+   "summary": "A very rare complete trilobite, head to tail, from the Jigunsan Formation.\nThis species is mostly found as fragments, and this specimen shows what it really looked like.",
+   "desc": "Together with Basiliella (PL-C-008-A), this is one of the large trilobites that represent the Middle Ordovician seas of the Korean Peninsula, and this specimen is very rare in being complete from head to tail. Teiichi Kobayashi first described it in 1934, the same year as Basiliella, and its present classification was settled after a review by Korean researchers in 1988. A member of the Asaphidae, it is a key species of the Jigunsan Formation (Taebaek Group, Joseon Supergroup) and so emblematic of its time that one trilobite zone of the Taebaek Group is named the Dolerobasilicus Zone. Its elongate tail shield bears about ten ribs, an important clue for telling it apart from similar trilobites elsewhere. How these two large trilobites shared food and space on the same muddy floor remains an intriguing question for understanding the Jigunsan ecosystem.\n\nThe Taebaek area preserves the best record of Paleozoic seas on the Korean Peninsula. The fine black shale of the Jigunsan Formation shows a clay-rich, organic-rich, low-oxygen sea floor. At that time the peninsula belonged to the North China block on the margin of Gondwana. This formation recently yielded a crinoid group previously known only from North America, and Ordovician trilobite tails from Myanmar have been compared with this species. These finds show that the seas of the Korean Peninsula 460 million years ago were connected with those of distant continents.\n\nTrilobites molted as they grew, and after death their bodies easily separated into head, thorax and tail. So Dolerobasilicus from the Jigunsan Formation is mostly found as scattered heads or tails, and many specimens in the literature are such partial fossils. Preserved as a single piece, this specimen shows in full what this leading inhabitant of the peninsula's Ordovician sea actually looked like. It has come down in a frame made in the 1980s or 1990s, the very period when Korean researchers were restudying the species."
+  }
  },
  {
   "code": "PL-C-043",
@@ -150,9 +175,14 @@
    "qYx9bjnaVRM",
    {
     "id": "YJcrOACvIo4",
-    "cap": "화석이 생성될 당시 해저 상상도"
+    "cap": "화석이 생성될 당시 해저 상상도",
+    "cap_en": "The sea floor when this fossil formed (artist's impression)"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A Moroccan slab with two starfish and a trilobite buried together 450 million years ago.\nThe intact five arms of the starfish, which normally fall apart quickly, point to sudden burial.",
+   "desc": "This rock seals a moment in an ancient sea about 450 million years ago, in the Late Ordovician. Excavated from the Kataoua Formation near Zagora at the foot of the Anti-Atlas in southern Morocco, it preserves two starfish (Asteroidea indet.) and an unidentified asaphid trilobite on the same surface. Echinoderms and arthropods fossilized side by side and still articulated are very rare in the fossil record, and the slab is valued as a three-dimensional snapshot of a sea-floor community. The ochre and red-brown iron oxide typical of Zagora fossils contrasts naturally with the gray-brown matrix and brings out the relief.\n\nThe skeleton of a starfish is made of thousands of tiny calcium carbonate ossicles loosely joined by muscle and ligament. After death, decay, currents and scavengers usually scatter the ossicles within hours or days. That these starfish keep the clear outline of their five arms and central disc suggests they were buried suddenly, alive or just after death. A powerful storm in high-latitude seas probably swept sediment across the sea floor (a tempestite), and fine sand and mud buried the starfish and trilobite at once, cutting off oxygen and preventing them from falling apart.\n\nThe Ordovician was when modern starfish and brittle stars branched off from early echinoderms and established their ecological roles. The sandy grain of the rock makes fine spines and tube-foot traces hard to make out, so the genus and species are left open, but the radiating arms and the rows of marginal plates are clearly visible. Starfish of the time moved slowly over the sea floor, eating organic debris or preying on sluggish bottom dwellers. Two individuals lying close together suggests they were gathered in a food-rich patch when they were buried.\n\nThe trilobite is left unidentified because the burial pressure and iron-oxide mineralization of the Kataoua Formation obscured the fine tail structures needed for identification. Even so, the broad, gently curved asaphid outline clearly shows one of the signature arthropods of the Paleozoic."
+  }
  },
  {
   "code": "PL-C-023",
@@ -170,14 +200,19 @@
    "img/PL-C-023-3.jpg",
    {
     "src": "img/PL-C-023-4.jpg",
-    "cap": "아네토세라스 전신 복원도"
+    "cap": "아네토세라스 전신 복원도",
+    "cap_en": "Reconstruction of Anetoceras"
    }
   ],
   "summary": "데본기 초기에 살았던 원시 암모노이드 아네토세라스입니다.\n껍데기가 서로 닿지 않고 느슨하게 감긴 암모나이트의 초기 모습을 보여줍니다.",
   "desc": "아네토세라스는 데본기 초기에 살았던 원시적인 암모노이드(Ammonoid)의 한 종류입니다. 우리가 흔히 아는 암모나이트의 아주 먼 조상 격인 생물이죠. 우리가 흔히 아는 암모나이트는 껍질이 서로 빈틈없이 맞닿아 촘촘하게 감겨 있지만, 아네토세라스는 암모나이트의 아주 초기 조상이라서 아직 완벽한 나선형으로 진화하기 전 단계입니다. 그래서 그림처럼 껍질의 마디들이 서로 닿지 않고 듬성듬성 떨어져 있는 느슨한 코일 형태를 띠는 것이 가장 큰 특징입니다. 껍데기가 느슨하게 열려 있어 물의 저항을 많이 받았기 때문에, 아네토세라스는 빠른 수영선수라기보다는 바다 속을 천천히 떠다니며 플랑크톤을 잡아먹던 부유성 생물이었을 것으로 추정됩니다.\n\n아네토세라스가 2억년 뒤 중생대 암모나이트 형태로 진화한 것은 바다에서의 생존 확률을 높이기 위한 결정적인 선택이었습니다. 가장 큰 이유는 유체역학적인 이점 때문입니다. 껍데기 사이의 구멍은 물속을 이동할 때 큰 저항을 만들어내어 빠른 이동을 방해했습니다. 하지만 구멍이 닫히며 매끄러운 원반 모양의 유선형 구조를 갖추게 되자, 물의 저항이 최소화되면서 포식자를 피하거나 먹이를 사냥할 때 훨씬 빠르고 민첩하게 헤엄칠 수 있게 되었습니다. 부력과 균형 제어 측면에서도 큰 발전이 있었습니다. 구조가 중심축을 향해 밀착되면서 무게 중심과 부력의 중심이 한곳으로 모이게 되었고, 덕분에 물속에서 흔들림 없이 안정적인 자세를 유지하며 정밀한 수직 이동이 가능해졌습니다. 아울러 바퀴들이 서로 맞물리며 외부 압력을 분산시키는 견고한 장갑 구조를 완성함으로써, 데본기 이후 급증한 강력한 해양 포식자들의 공격으로부터 몸을 보호하는 방어력까지 동시에 갖추게 됩니다.",
   "locality": "Tazoulait Fm., Tazarine, Morocco",
   "size": "지름 9.5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "Anetoceras, a primitive ammonoid from the Early Devonian.\nIts loosely coiled shell, with whorls not touching, shows the earliest form of the ammonites.",
+   "desc": "Anetoceras is a primitive ammonoid from the Early Devonian, a very distant ancestor of the familiar ammonites. In typical ammonites the whorls are tightly coiled and touch one another, but Anetoceras came before the perfect spiral evolved. Its most distinctive feature is this loose coil, with gaps between the whorls. Because the open shell met strong water resistance, Anetoceras was probably not a fast swimmer but a drifter that floated slowly and caught plankton.\n\nThe evolution from Anetoceras to the Mesozoic ammonite form over 200 million years was a decisive step toward survival at sea. The main reason was hydrodynamics. The gap between whorls created drag that slowed movement through water. Once the gap closed into a smooth, streamlined disc, drag dropped and the animal could swim faster and more nimbly to escape predators or catch prey. Buoyancy and balance also improved. As the coil tightened around its axis, the centers of mass and buoyancy came together, allowing a steady posture and precise vertical movement. The interlocking whorls also formed a sturdy armor that spread outside pressure, protecting the animal from the powerful marine predators that multiplied after the Devonian."
+  }
  },
  {
   "code": "PL-C-004",
@@ -204,9 +239,14 @@
   "videos": [
    {
     "id": "zhhu58R_DbY",
-    "cap": "스스로를 보호하기 위해 몸을 둥글게 마는 모습"
+    "cap": "스스로를 보호하기 위해 몸을 둥글게 마는 모습",
+    "cap_en": "Rolling up to protect itself"
    }
-  ]
+  ],
+  "en": {
+   "summary": "An unusual trilobite with a large, snake-like glabella and small eyes that stick out to the sides.\nWhen it rolled up, the long spines on its segments radiated outward to fend off predators like placoderms.",
+   "desc": "The head of this fossil is very large and distinctive. The glabella bulges forward, recalling the head of a snake. Small eyes that protrude to the sides gave a wide field of view for watching for predators. Each segment ends in a long, sharp spine. These were not for show but a defense against the powerful new predators of the time, the placoderms (specimen PL-C-039). When the animal rolled up, the spines radiated in every direction like those of a sea urchin. Making itself awkward to bite would have been a real survival advantage."
+  }
  },
  {
   "code": "PL-C-029",
@@ -227,14 +267,19 @@
    "img/PL-C-029-6.jpg",
    {
     "src": "img/PL-C-029-7.jpg",
-    "cap": "메타칸티나 삼엽충 전신 복원도"
+    "cap": "메타칸티나 삼엽충 전신 복원도",
+    "cap_en": "Reconstruction of Metacanthina"
    }
   ],
   "summary": "곤충처럼 수많은 렌즈가 박힌 입체적인 겹눈과 날카로운 가시를 지닌 데본기 삼엽충입니다.\n밝은 모암 위로 검은 외골격을 정교하게 드러낸 모로코 장인의 손길이 돋보이는 표본입니다.",
   "desc": "모로코산 메타칸티나 삼엽충은 화석 수집가들과 고생물학자들 사이에서 매우 인기가 높고 대중적인 삼엽충 중 하나입니다. 매우 선명하게 보존된 이 소형 삼엽충 화석은 몸 마디마디마다 날카로운 측엽 가시가 튀어나와 있고,  꼬리 부분에도 가시가 발달해 있습니다. 특히, 뒤쪽을 향해 길게 뻗은 볼침을 가지고 있는 것이 특징입니다.\n\n데본기는 어류의 시대였습니다. 턱이 발달한 강력한 포식자(판피어, 표본번호: PL-C-039)들이 등장하자, 삼엽충들은 먹히지 않기 위해 몸을 보호할 갑옷과 가시가 필요했습니다. 이러한 가시는 포식자가 한입에 삼키기 어렵게 만들고, 몸을 둥글게 말았을 때 모든 방향으로 가시가 뻗쳐 완벽한 방어 태세를 갖추도록 해줍니다. 이 삼엽충의 또 다른 신체적 특징은 날카로운 가시와 더불어 입체적인 눈입니다. 곤충의 겹눈처럼 수많은 미세한 렌즈가 박힌 거대하고 입체적인 눈을 가지고 있어 주변의 포식자나 먹이를 정밀하게 감지할 수 있었습니다.\n\n모로코산 메타칸티나가 유명한 또다른 이유는 보존 상태와 정밀한 가공 기술 덕분입니다. 암석 속에 파묻혀 있던 어두운색의 삼엽충 외골격을 투박한 주변 석회암 밖으로 입체적으로 도드라지게 깎아내는 에어 스크라이브 공정을 거치는데, 기술이 뛰어난 모로코 장인들은 가시 하나하나를 공중에 띄우듯 입체적으로 완전히 분리해 내기도 합니다. 모로코산 특유의 밝은 바탕 돌과 검은 외골격의 강한 대비가 아주 멋진 시각적 효과를 줍니다.",
   "locality": "Ihandar Fm., Alnif, Morocco",
   "size": "6.6 × 6.4 × 5.1 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A Devonian trilobite with sharp spines and insect-like compound eyes packed with lenses.\nMoroccan preparators have freed its dark exoskeleton from the pale matrix with remarkable skill.",
+   "desc": "Metacanthina from Morocco is one of the most popular trilobites among collectors and paleontologists alike. This small, very crisply preserved specimen has sharp pleural spines on every segment and spines on the tail as well. Its long genal spines sweep backward.\n\nThe Devonian was the Age of Fishes. When powerful jawed predators appeared (placoderms, specimen PL-C-039), trilobites needed armor and spines to avoid being eaten. Spines made them hard to swallow whole, and when the body rolled up they pointed in every direction for a complete defense. Besides its spines, this trilobite has prominent eyes. Like the compound eyes of insects, its large raised eyes hold countless tiny lenses that let it detect predators and prey precisely.\n\nMoroccan Metacanthina are also famous for their preservation and fine preparation. The dark exoskeleton is carved out of the surrounding limestone with an air scribe, and the best Moroccan preparators free every spine so that it seems to float in the air. The strong contrast between the pale Moroccan matrix and the black exoskeleton is visually striking."
+  }
  },
  {
   "code": "PL-C-039",
@@ -259,9 +304,14 @@
   "videos": [
    {
     "id": "V5htgkXju5I",
-    "cap": "삼엽충을 사냥 중인 판피어 복원도"
+    "cap": "삼엽충을 사냥 중인 판피어 복원도",
+    "cap_en": "A placoderm hunting trilobites (reconstruction)"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A top predator of Devonian seas that crushed trilobites with blade-like jaw plates.\nEven the cross-shaped sclerotic ring and the pineal opening on the skull are preserved in 3D.",
+   "desc": "This is a representative Late Devonian placoderm, notable for its hard armor preserved in fine three-dimensional detail. Placoderms were powerful predators at the top of the Devonian ecosystem, crushing the hard exoskeletons of trilobites with strong tooth plates. The thick armor covering the head and chest protected against attack and absorbed the shock of hunting. Instead of true teeth, their jaw bones themselves formed sharp blades for slicing and crushing prey. The combination of strong bite force and a streamlined body made them a deadly threat to animals such as trilobites. The rise of placoderms clearly shows the ecological revolution that jaws brought to vertebrate evolution.\n\nThe T-shaped eye structure in the fossil is the sclerotic ring, formed by interlocking sclerotic plates. The lens and eyeball sat in the open space at the center of this cross-shaped bony structure. Unlike the eyes of today's sharks, which simply sit in soft tissue, a placoderm's eye was physically enclosed by several bone pieces locked together in a cross. This kept the eyeball in shape against water pressure during deep dives or fast swimming. Because the sclerotic plates are much thinner than the skull armor, they are usually lost or pushed inward during fossilization. A clear cross structure inside the orbit, as in this specimen, is strong evidence that the body was buried with almost no disturbance.\n\nThe small hole in the middle of the skull is the pineal plate. It is not an image-forming eye but an opening that let the pineal gland beneath it sense light. Devonian placoderms used the light coming through it to tell day from night and to regulate seasonal rhythms. It is an ancient structure still found in some modern lizards and in primitive fishes such as lampreys."
+  }
  },
  {
   "code": "PL-C-042",
@@ -289,10 +339,15 @@
   "videos": [
    {
     "id": "Q4VCIOSpAto",
-    "cap": "케이초우사우루스를 사냥하는 믹소사우루스 복원도"
+    "cap": "케이초우사우루스를 사냥하는 믹소사우루스 복원도",
+    "cap_en": "Mixosaurus hunting Keichousaurus (reconstruction)"
    },
    "ejNPw_2F1sQ"
-  ]
+  ],
+  "en": {
+   "summary": "A small marine reptile that swam shallow seas 240 million years ago.\nA finely prepared, unrestored specimen that keeps even its needle-like teeth and tiny toe claws.",
+   "desc": "This is a top-grade, unrestored, finely prepared specimen of Keichousaurus, a small marine reptile that swam shallow seas about 240 million years ago. The animal is 9 cm long and is preserved in sharp relief in the middle of its natural matrix, showing the remarkable fine anatomy of a Triassic sea creature. Keichousaurus is a small aquatic reptile related to the ancestors of the sauropterygians, the group whose plesiosaurs later ruled Mesozoic seas. Adults were usually only 15 to 30 cm long, and they were nimble small predators in their ecosystem. Their skeletons show clear adaptations to life in water. Thick, dense ribs (pachyostosis) increased body density and acted as built-in ballast, helping the animal settle near the bottom of shallow seas. Paddle-like limbs and a long, flexible tail propelled it through the water, and its long neck and flexible jaws snapped up small fish, larvae, ammonites and tiny early crustaceans. Keichousaurus is also known to have given birth to live young in the sea rather than laying eggs on shore.\n\nUnder high magnification you can see needle-thin conical teeth, only 0.15 mm wide at the base, still standing unbroken along the jaw as if they had caught prey yesterday. The fine finger and toe bones remain fully articulated with nothing missing, and even the minute terminal claws, the parts most easily crushed or lost in preparation, are exposed in their sharp original shape.\n\nThe outlines of the orbit and temporal opening, the fine sutures between skull bones, the tall neural spines along the vertebrae and the textured bone surface of the ribs are all preserved in crisp relief. Keeping the fine anatomy of a Triassic marine reptile intact, this specimen is more than a display piece. It shows both the art of microscope preparation and the highest level of scientific preservation."
+  }
  },
  {
   "code": "PL-C-026",
@@ -309,14 +364,19 @@
    "img/PL-C-026-2.jpg",
    {
     "src": "img/PL-C-026-3.jpg",
-    "cap": "케이초우사우루스를 사냥하는 믹소사우루스 복원도"
+    "cap": "케이초우사우루스를 사냥하는 믹소사우루스 복원도",
+    "cap_en": "Mixosaurus hunting Keichousaurus (reconstruction)"
    }
   ],
   "summary": "믹소사우루스는 도마뱀과 물고기의 특징이 섞인 원시 어룡으로, 육지 파충류가 바다 적응 생물로 진화한 과정을 보여주는 중요 학술 화석입니다.",
   "desc": "이 복원되지 않은 화석은 중생대 테티스해를 지배했던 소형 어룡, 믹소사우루스입니다. 도마뱀을 닮은 원시적 골격과 물고기의 지느러미, 그리고 유선형 몸매가 결합된 이 종은, 파충류가 바다로 돌아가 어룡으로 진화하던 결정적 단계를 보여주는 학술적 가교 역할을 합니다. 이 화석의 가장 압도적인 특징은 보존 상태가 매우 뛰어난 선명한 이빨입니다. 믹소사우루스는 '혼합된 도마뱀'이라는 뜻의 이름처럼, 이빨의 형태가 하나로 통일되지 않고 위치에 따라 다른 '이형치' 구조를 보입니다. 턱 앞부분에는 뾰족하고 날카로운 송곳니 모양의 이빨이 있어 미끄러운 물고기, 오징어, 소형 파충류인 케이초우사우루스(15~30cm)를 사냥하기에 적합합니다. 연안에 대량으로 서식하던 케이초우사우루스는 이들에게 아주 훌륭한 먹잇감이었습니다. 실제로 트라이아스기 어룡류 화석의 위 내용물에서 케이초우사우루스류의 뼈 조각이 발굴되어 믹소사우루스가 이 작은 파충류를 직접 포식했음을 잘 뒷받침해 줍니다. 산출 지층인 Falang Formation 은 당시 산소가 희박한 해양 환경 덕분에 사체가 부패하기 전 고운 진흙 속에 순식간에 매몰되는 완벽한 밀봉 상태를 수억 년간 유지해 왔습니다.",
   "locality": "Falang Fm., Guizhou, China",
   "size": "39 cm (모암 43 × 23.5 × 2 cm)",
-  "rest": ""
+  "rest": "",
+  "en": {
+   "summary": "Mixosaurus, a primitive ichthyosaur that mixes lizard and fish features.\nAn important fossil that shows how land reptiles evolved into animals adapted to the sea.",
+   "desc": "This unrestored fossil is Mixosaurus, a small ichthyosaur that ruled the Tethys Sea in the Mesozoic. Combining a lizard-like primitive skeleton with fish-like fins and a streamlined body, it is a scientific bridge that shows the key stage when reptiles returned to the sea and became ichthyosaurs. The most striking feature of this fossil is its exceptionally well-preserved teeth. True to its name, 'mixed lizard,' Mixosaurus has heterodont teeth that differ by position along the jaw. Sharp, pointed teeth at the front of the jaw were suited to catching slippery fish, squid and the small reptile Keichousaurus (15–30 cm). Keichousaurus lived in large numbers along the coast and made excellent prey. Bones of Keichousaurus-like reptiles have in fact been found in the stomach contents of Triassic ichthyosaurs, supporting the idea that Mixosaurus hunted them. In the low-oxygen sea of the Falang Formation, carcasses were buried in fine mud before they could decay and stayed sealed for hundreds of millions of years."
+  }
  },
  {
   "code": "PL-C-002",
@@ -337,7 +397,11 @@
   "desc": "이 화석은 중생대 테티스해의 얕은 바다를 누비던 소형 암모나이트입니다. 영국 도싯 지역의 '쥬라기 코스트'에서 주로 산출되는 이 종은 암모나이트 진화사에서 초기 형태를 잘 보여주는 표준 화석으로 손꼽힙니다. 약 1~3 cm 내외의 아담한 크기를 가진 이들은 현대의 앵무조개처럼 격벽으로 나뉜 내부 공간에 공기를 채워 부력을 조절하며 이동했습니다. 껍데기 표면에는 중심부에서 바깥쪽으로 뻗어 나가는 평평하고 굵직한 갈비뼈 모양의 능선(Ribs)이 발달해 있는데, 이는 외부의 수압으로부터 몸체를 보호하고 물의 저항을 제어하는 기능을 수행했습니다. 해당 표본은 암모나이트 특유의 나선형 구조가 중심부까지 뒤틀림 없이 보존되어 있어 당시의 성장 과정을 정밀하게 관찰할 수 있습니다. 이들은 군집 생활을 했던 생태적 특성상 단독 개체보다는 여러 마리가 한데 뒤섞인 형태로 자주 발견되는데, 본 표본 역시 주된 개체의 하단부에 또 다른 한 마리가 밀착되어 있었던 선명한 흔적이 남아 있습니다. 이러한 흔적은 퇴적 당시 두 개체가 물리적으로 중첩되었거나, 혹은 죽은 뒤 해류에 의해 좁은 공간에 함께 매몰되었음을 나타내는 중요한 증거입니다.",
   "locality": "Blue Lias, Dorset, England",
   "size": "3 cm (모암 11 × 9 × 3 cm)",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A British ammonite made beautiful by the sharp contrast of white shell and gray rock.",
+   "desc": "This is a small ammonite that swam the shallow seas of the Mesozoic Tethys. Found mainly on the Jurassic Coast of Dorset, England, the species is a standard index fossil that shows an early stage in ammonite evolution. At about 1 to 3 cm across, it controlled its buoyancy like a modern nautilus by filling the chambers of its shell with gas. The shell bears broad, flat ribs that run outward from the center, which protected the body against water pressure and helped control drag. In this specimen the spiral is preserved undistorted right to the center, so its growth can be studied closely. Because these ammonites lived in groups, they are often found jumbled together rather than alone, and this specimen also shows a clear trace of a second individual pressed against the underside of the main one. That trace is good evidence that the two overlapped when the sediment was laid down, or were swept into a small space by currents after death and buried together."
+  }
  },
  {
   "code": "PL-C-007",
@@ -354,15 +418,18 @@
    "img/PL-C-007-2.jpg",
    {
     "src": "img/PL-C-007-3.jpg",
-    "cap": "프랑스 현지 발굴 현장의 모습"
+    "cap": "프랑스 현지 발굴 현장의 모습",
+    "cap_en": "The excavation site in France"
    },
    {
     "src": "img/PL-C-007-4.jpg",
-    "cap": "양각과 음각 화석을 분리하는 모습"
+    "cap": "양각과 음각 화석을 분리하는 모습",
+    "cap_en": "Splitting the raised cast from the hollow print"
    },
    {
     "src": "img/PL-C-007-5.jpg",
-    "cap": "프랑스 얕은 해안가를 걷고 있는 수각류 복원도"
+    "cap": "프랑스 얕은 해안가를 걷고 있는 수각류 복원도",
+    "cap_en": "A theropod walking a shallow French shore (reconstruction)"
    }
   ],
   "summary": "약 1억 8천만 년 전 프랑스 해안의 진흙을 걸어간 소형 육식공룡의 발자국입니다.\n발자국 모양이 도장처럼 볼록하게 튀어나온 양각 형태로 보존된 귀한 표본입니다.",
@@ -372,7 +439,11 @@
   "rest": "무복원",
   "videos": [
    "sEtT8lfZRnc"
-  ]
+  ],
+  "en": {
+   "summary": "The footprint of a small meat-eating dinosaur that walked across French coastal mud 180 million years ago.\nA prized specimen preserved in raised relief, like the impression of a stamp.",
+   "desc": "Grallator is not the name of a dinosaur skeleton but an ichnotaxon, a name given to fossil footprints. This track was left about 180 million years ago, in the Early Jurassic, by a small theropod walking briskly across coastal mud in Languedoc-Roussillon, France. It has three long toes in a trident shape, with the middle toe projecting farthest. The trackmaker is thought to be an early theropod related to Coelophysis or Dilophosaurus, a slender two-legged predator about 2 to 3 m long. Found in French dolomitic strata, the fossil shows that Europe was then not one great landmass but a warm, subtropical coast of many islands. The carbonate-rich rock indicates a lagoon or tidal flat connected to a shallow sea. The spacing between footprints lets us calculate the speed and stride of the animal, a precious record of how living dinosaurs moved that bones alone cannot give.\n\nThis fossil is preserved in raised relief. Footprints are usually pressed into the ground as hollows, but when new sediment fills them, hardens and the original layer later breaks away, the print stands out as a cast, like the impression of a stamp. This points to a very fine-grained depositional setting and allows details such as toe pads and claw marks to be preserved. Raised casts are valued about 10 to 20% higher than hollow prints of the same size. Until a few years ago European finds circulated among collectors from time to time, but they have recently become very hard to obtain. France and other European countries have greatly tightened laws on the export of natural heritage and fossils, and international enforcement against illegal fossil trading has become stricter. The theropod tracks on the market today are rare pieces collected legally in the past and traded only in limited numbers among private collectors and museums."
+  }
  },
  {
   "code": "PL-C-016",
@@ -390,18 +461,24 @@
    "img/PL-C-016-3.jpg",
    {
     "src": "img/PL-C-016-4.jpg",
-    "cap": "Posidonia Shale 채석장"
+    "cap": "Posidonia Shale 채석장",
+    "cap_en": "Posidonia Shale quarry"
    },
    {
     "src": "img/PL-C-016-5.jpg",
-    "cap": "암모나이트를 사냥 중인 어룡 스테노프테리기우스(Stenopterygius) 복원도"
+    "cap": "암모나이트를 사냥 중인 어룡 스테노프테리기우스(Stenopterygius) 복원도",
+    "cap_en": "The ichthyosaur Stenopterygius hunting ammonites (reconstruction)"
    }
   ],
   "summary": "독일의 셰일 지층에서 여러 마리가 한데 모여 발견된 쥐라기 암모나이트 군집화석 입니다.",
   "desc": "이 암모나이트는 촘촘한 줄무늬를 지니는 것이 특징입니다. 이 구조는 수압을 견디며 몸을 보호하는 동시에, 물속에서 방향을 틀 때 저항을 조절하는 역할을 했습니다. 이들은 주로 대륙붕의 얕은 바다에서 군집을 이루며 살았습니다. 오늘날의 오징어나 문어처럼 제트 분사 방식을 통해 수중을 유영했으며, 포식자를 피해 상하로 이동하는 수직 이동 능력도 뛰어났을 것으로 추정됩니다. 입 주변에 촉수가 달려 있어 작은 갑각류나 플랑크톤을 잡아먹는 육식성 포식자였습니다. 동시에 거대한 해양 파충류인 어룡이나 장경룡의 주된 먹이이기도 했습니다. 이 화석이 발견된 포시도니아 셰일층은 당시 바다 바닥에 산소가 거의 없던 무산소 환경이었습니다. 죽은 암모나이트가 바닥으로 가라앉았을 때, 박테리아나 포식자가 접근하지 못해 껍질의 미세한 줄무늬 하나하나가 썩지 않고 완벽하게 보존될 수 있었습니다.",
   "locality": "Posidonia Shale, Forchheim, Germany",
   "size": "24 × 13 × 6 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A Jurassic ammonite cluster from German shale, with many individuals gathered on one slab.",
+   "desc": "This ammonite is known for its dense ribbing. The ribs protected the shell against water pressure and helped control drag when it turned in the water. These ammonites lived in groups in the shallow seas of the continental shelf. Like modern squid and octopus, they swam by jet propulsion and were probably good at moving up and down to avoid predators. With tentacles around the mouth, they were carnivores that caught small crustaceans and plankton. At the same time, they were a main food of the great marine reptiles, the ichthyosaurs and plesiosaurs. The Posidonia Shale where this fossil was found formed on a nearly oxygen-free sea floor. When dead ammonites sank to the bottom, bacteria and scavengers could not reach them, so every fine rib of the shell was preserved without decay."
+  }
  },
  {
   "code": "PL-C-010",
@@ -418,7 +495,8 @@
    "img/PL-C-010-2.jpg",
    {
     "src": "img/PL-C-010-3.jpg",
-    "cap": "에리마 모데스티포르미스 복원도"
+    "cap": "에리마 모데스티포르미스 복원도",
+    "cap_en": "Reconstruction of Eryma modestiformis"
    }
   ],
   "summary": "약 1억 5천만 년 전, 독일의 얕은 바다에 살았던 고대 바닷가재 입니다.\n집게발의 돌기와 꼬리 부채까지 정교하게 남았고 자외선을 비추면 아름답게 빛납니다.",
@@ -429,9 +507,14 @@
   "videos": [
    {
     "id": "J95AyK9WDVA",
-    "cap": "독일 현지 발굴 현장의 모습"
+    "cap": "독일 현지 발굴 현장의 모습",
+    "cap_en": "The excavation site in Germany"
    }
-  ]
+  ],
+  "en": {
+   "summary": "An ancient lobster that lived in the shallow seas of Germany about 150 million years ago.\nThe bumps on its claws and its tail fan are finely preserved, and it glows beautifully under UV light.",
+   "desc": "This fossil is an ancient lobster that roamed shallow tropical sea floors about 150 million years ago, in the Late Jurassic. It represents the Erymidae, ancestors of modern lobsters and crayfish, and was a scavenger and hunter of small invertebrates in its ecosystem. The highlights of this specimen are its fine claws and the pattern of its carapace. The long claws are densely set with tiny bumps, and the carapace covering head and chest preserves the complex grooves typical of Eryma in relief. Thanks to the low-oxygen, highly saline waters of Solnhofen, the texture of the thin shell and even the fine shapes of leg segments and tail fan were fossilized. What sets this specimen apart is its fluorescence under ultraviolet (UV) light. For a fossil to fluoresce, its organic material, such as the chitin shell, must be replaced very precisely by minerals such as phosphate before it decays."
+  }
  },
  {
   "code": "PL-C-015",
@@ -449,14 +532,19 @@
    "img/PL-C-015-3.jpg",
    {
     "src": "img/PL-C-015-4.jpg",
-    "cap": "에이게르 스피니페스 복원도"
+    "cap": "에이게르 스피니페스 복원도",
+    "cap_en": "Reconstruction of Aeger spinipes"
    }
   ],
   "summary": "약 1억 5천만 년 전 독일의 석호를 누비던 고대 바다 새우의 화석 입니다.\n전체적인 윤곽과 실처럼 가는 수염이 매우 선명하게 보존되어 있습니다.",
   "desc": "이 화석은 쥐라기 후기, 독일 솔른호펜(Solnhofen)의 석호를 누비던 고대 해양 새우입니다. 쥐라기 해양 갑각류 중에서도 가장 화려하고 정교한 외형을 자랑하며, 현대의 보리새우류와 친척 관계에 있는 종입니다. 그리고 이 화석은 특징은 몸체보다 훨씬 길게 뻗은 실처럼 가는 수염 입니다. 이 수염은 자기 몸길이의 2~3배를 훌쩍 넘기도 합니다. 1억 5천만 년 전 솔른호펜의 석호 바닥은 시야가 흐릿하거나 장애물이 많았을 텐데, 새우는 이 긴 수염을 레이더처럼 사방으로 뻗어 포식자의 접근을 감지하거나 먹잇감의 진동을 느꼈을 것입니다. 그리고 곤충의 더듬이와 마찬가지로 새우의 수염은 단백질과 키틴질로 이루어진 아주 연약한 조직입니다. 보통은 죽자마자 분해되거나 물살에 휩쓸려 꺾이기 마련인데, 이 표본처럼 수염이 길게 남아 있다는 건 사후 퇴적이 매우 즉각적으로 이루어졌을 것입니다.",
   "locality": "Solnhofen Limestone, Bavaria, Germany",
   "size": "19 × 12 × 0.7 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A fossil of an ancient sea shrimp that swam the lagoons of Germany about 150 million years ago.\nIts overall outline and thread-thin antennae are preserved very clearly.",
+   "desc": "This fossil is an ancient marine shrimp that swam the lagoons of Solnhofen, Germany, in the Late Jurassic. It is among the most elegant and finely built Jurassic crustaceans and is related to today's penaeid shrimp. Its standout feature is its thread-thin antennae, which stretch far beyond the body, sometimes two to three times its length. The lagoon floor at Solnhofen 150 million years ago was probably murky and cluttered, and the shrimp would have spread these long antennae like radar to sense approaching predators or the vibrations of prey. Like insect antennae, shrimp antennae are very delicate structures of protein and chitin. They usually break down or snap in the current right after death, so antennae preserved this long mean the shrimp was buried almost immediately."
+  }
  },
  {
   "code": "PL-C-020",
@@ -477,7 +565,11 @@
   "desc": "미국 유타주의 모리슨 지층(Morrison Formation)에서 산출되는 이 초식공룡 분변화석은 약 1억 5천만 년 전 쥐라기 생태계의 먹이사슬과 환경을 고스란히 담고 있습니다. 이 화석의 가장 큰 특징 중 하나는 내부에서 관찰되는 흰색 결정입니다. 이는 공룡이 섭취한 물질이 아니라, 수천만 년에 걸친 화석화 과정에서 유기물이 부패한 빈 공간에 규산(Silica)이나 칼슘 성분이 풍부한 지하수가 침투하여 형성된 석영 또는 방해석 결정입니다. 이러한 광물 치환 덕분에 내부 조직이 물리적으로 보존될 수 있었습니다. 초식공룡 분변 화석에서는 화석 내부에 소화되다 남은 나뭇가지, 잎사귀, 씨앗 등의 식물성 섬유질 흔적이 지배적입니다. 우측 사진에 있는 석영속의 검은 알갱이가 식물화석의 흔적입니다. 모리슨 지층은 당시 거대 초식공룡인 브라키오사우루스나 아파토사우루스의 주요 서식지였으므로, 대형 분변 화석은 이들의 것일 확률이 높습니다.",
   "locality": "Morrison Fm., Utah, USA",
   "size": "10.8 × 8.5 × 5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "Fossil dung left by a Jurassic plant-eating dinosaur in Utah about 150 million years ago.\nInside are traces of partly digested plants and sparkling quartz crystals.",
+   "desc": "Found in the Morrison Formation of Utah, this herbivorous dinosaur coprolite preserves the food web and environment of a Jurassic ecosystem about 150 million years ago. One of its most striking features is the white crystals inside. They were not eaten by the dinosaur. They are quartz or calcite crystals that formed when groundwater rich in silica or calcium seeped into spaces left by decaying organic matter over tens of millions of years. This mineral replacement physically preserved the internal structure. Herbivore coprolites are dominated by traces of plant fiber, such as partly digested twigs, leaves and seeds. The black grains in the quartz shown in the photo are traces of plant fossils. The Morrison Formation was home to giant herbivores such as Brachiosaurus and Apatosaurus, so a large coprolite like this most likely came from one of them."
+  }
  },
  {
   "code": "PL-C-024",
@@ -495,7 +587,8 @@
    "img/PL-C-024-3.jpg",
    {
     "src": "img/PL-C-024-4.jpg",
-    "cap": "알로사우루스 복원도"
+    "cap": "알로사우루스 복원도",
+    "cap_en": "Reconstruction of Allosaurus"
    },
    "img/PL-C-024-5.jpg"
   ],
@@ -503,7 +596,11 @@
   "desc": "이 화석은 약 1억 5,000만 년 전 쥐라기 후기, 북미 대륙을 지배했던 '공포의 사자' 알로사우루스의 치아 화석입니다. 본 아카이브가 소장한 이 표본은 2인치(약 5 cm)에 달하는 대형 치아로, 발굴 당시의 모암(Matrix)에 속에 자연스럽게 박혀 있는 상태 그대로 복원 없이 보존되어 있어 마치 시간이 멈춘 듯한 경이로운 현장감을 선사합니다. 이빨 화석 주변에 존재하는 검정색 조각들은 알로사우루스의 뼈  화석으로 추정됩니다. 알로사우루스는 몸길이 8.5~12 m, 체중 최대 2.5 톤에 육박하는 쥐라기 최상위 포식자였으며, 이 2인치 크기의 치아는 당시 거대 용각류나 스테고사우루스를 사냥하던 성체 개체의 강력한 위용을 그대로 투영합니다. 많은 분들이 육식 공룡의 치아를 모두 '칼날 같다'고 오해하시지만, 백악기의 티라노사우루스가 뼈를 으스러뜨리기 위해 육중하고 두툼한 '바나나형' 치아 단면을 가졌다면, 알로사우루스는 먹잇감의 가죽을 깊숙이 뚫고 들어가 살점을 찢어내는 데 최적화된 아몬드 같은 '단검형' 구조를 가집니다.",
   "locality": "Morrison Fm., Wyoming, USA",
   "size": "이빨 길이 5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A tooth of Allosaurus, which ruled North America about 150 million years ago.\nIt is still set in the rock it was excavated from, giving a vivid sense of the dig site.",
+   "desc": "This is a tooth of Allosaurus, the 'lion of terror' that ruled North America about 150 million years ago in the Late Jurassic. The archive's specimen is a large tooth of 2 inches (about 5 cm), preserved without restoration and still set naturally in the matrix it was excavated from, as if time had stopped. The black fragments around the tooth are thought to be Allosaurus bone. Allosaurus was a top Jurassic predator 8.5 to 12 m long and weighing up to about 2.5 tonnes, and a 2-inch tooth reflects the power of an adult that hunted giant sauropods and Stegosaurus. Many people assume all meat-eating dinosaur teeth are blade-like, but while the Cretaceous Tyrannosaurus had thick, banana-shaped teeth for crushing bone, Allosaurus had almond-shaped, dagger-like teeth built to pierce deep through hide and tear away flesh."
+  }
  },
  {
   "code": "PL-C-009",
@@ -523,7 +620,11 @@
   "desc": "이 화석은 약 1억 5천만 년 전 쥐라기 후기, 독일 솔른호펜 석호에 떨어져 보존된 곤충입니다. 네 장의 날개를 양옆으로 펼친 채 매몰되었으며, 머리 앞쪽으로 길게 휘어진 한 쌍의 더듬이와 다리, 마디가 구분되는 통통한 몸체를 관찰할 수 있습니다. 곤충은 몸이 연약하여 화석으로 남기 매우 어렵지만, 솔른호펜 석호는 염분이 높고 산소가 부족해 사체를 분해하는 생물이 거의 살 수 없었습니다. 덕분에 해안가 숲에서 바람에 날려 석호로 떨어진 곤충들이 고운 석회 진흙에 덮여 원래의 형태를 간직할 수 있었습니다.\n\n이 표본은 입수 당시 쥐라기 나방으로 알려진 리마코디테스 메조조이쿠스(Limacodites mesozoicus)라는 이름으로 소개되었습니다. 그러나 이 학명은 2009년 솔른호펜 곤충 화석 재검토 연구에서 나방이 아닌 대형 매미류(팔라에온티니과)인 프롤리스트라 리토그라피카(Prolystra lithographica)의 이명으로 정리되었습니다. 그런데 팔라에온티니과는 짧은 더듬이와 폭 넓은 앞날개를 가진 반면, 이 표본은 긴 더듬이와 길쭉한 날개를 지니고 있어 기존 동정과 일치하지 않습니다. 이에 본 아카이브는 이 표본을 미동정 곤충(Insecta indet.)으로 분류하고, 보존 상태에 대한 정밀 검사와 전문가 동정을 진행할 예정입니다. 화석의 이름은 한 번 정해지면 끝나는 것이 아니라, 새로운 관찰과 연구에 따라 계속 바뀝니다. 100년 넘게 나방으로 불리던 화석이 매미의 친척으로 밝혀진 것처럼, 이 작은 곤충의 정체 역시 아직 풀리지 않은 질문으로 남아 있습니다.",
   "locality": "Solnhofen Limestone, Bavaria, Germany",
   "size": "11.7 × 13.3 × 0.5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "An insect that fell into a German lagoon and was preserved with its wings spread.\nWith its long antennae, it may be an ancient moth or cicada relative.",
+   "desc": "This insect fell into the Solnhofen lagoon in Germany about 150 million years ago, in the Late Jurassic, and was preserved there. It was buried with its four wings spread to the sides, and you can see a pair of long, curved antennae in front of the head, the legs and a plump, segmented body. Insects are delicate and rarely fossilize, but the Solnhofen lagoon was so salty and low in oxygen that almost nothing could live there to break down remains. Insects blown into the lagoon from coastal forests were covered by fine lime mud and kept their original form.\n\nWhen acquired, this specimen was labeled Limacodites mesozoicus, a name long used for a Jurassic moth. However, a 2009 review of Solnhofen insect fossils treated that name as a synonym of Prolystra lithographica, a large cicada-like insect (Palaeontinidae), not a moth. Palaeontinids have short antennae and broad forewings, while this specimen has long antennae and narrow wings, so the earlier identification does not fit. The archive therefore lists it as an unidentified insect (Insecta indet.) and plans a detailed examination and expert identification. A fossil's name is not fixed once given. It changes with new observations and research. Just as a fossil called a moth for more than a century turned out to be a cicada relative, the identity of this small insect remains an open question."
+  }
  },
  {
   "code": "PL-C-037",
@@ -541,18 +642,24 @@
    "img/PL-C-037-3.jpg",
    {
     "src": "img/PL-C-037-4.jpg",
-    "cap": "발굴 진행 전 암석의 모습"
+    "cap": "발굴 진행 전 암석의 모습",
+    "cap_en": "The rock before preparation"
    },
    {
     "src": "img/PL-C-037-5.jpg",
-    "cap": "프시타코사우루스 복원도"
+    "cap": "프시타코사우루스 복원도",
+    "cap_en": "Reconstruction of Psittacosaurus"
    }
   ],
   "summary": "화산재에 순식간에 묻혀 전신이 거의 완전하게 남은 백악기 초식공룡 프시타코사우루스입니다.",
   "desc": "프시타코사우루스는 중생대 백악기 전기에 등장한 초기 형태의 각룡류 공룡 속입니다. 중생대 백악기 초기에 아시아 전역에서 번성했던 소형 초식 공룡으로, 앵무새 도마뱀이라는 이름처럼 단단하고 강력한 부리를 가졌습니다. 이들은 트리케라톱스와 같은 거대 뿔공룡(각룡류)의 초기 조상 그룹에 속하지만, 화려한 뿔이나 목 장식(프릴) 대신 이족 보행을 하는 민첩한 신체 구조를 유지하고 있었습니다. 특히 일부 표본에서 꼬리 위쪽에 빳빳한 강모(Bristles) 흔적이 발견되면서 깃털의 진화 과정을 밝히는 중요한 학술적 열쇠가 되었으며, 이빨 대신 위 속의 돌인 위석을 이용해 거친 식물을 분쇄하는 독특한 소화 방식을 가졌습니다. 또한 새끼들을 무리 지어 돌보는 육아 행동의 증거가 화석으로 남을 만큼 복잡한 사회성을 가졌던 것으로 추정됩니다.\n\n오늘날의 북아시아와 동남아시아 일대에서 다양한 종이 보고되어 있으며, 그중에서도 중국 랴오닝성(Liaoning Province)에서 화석이 풍부하게 산출됩니다. 해당 표본은 화산 활동에 수반된 화산재 및 화산쇄설성 퇴적물에 의해 급격히 매몰·보존된 상태가 관찰됩니다. 이러한 퇴적 환경은 공룡의 원형을 온전하게 화석으로 보존하게 하는 요인으로 작용합니다. 본 화석은 전신이 거의 완전한 골격 상태로 확인됩니다. 개체는 몸을 웅크린 채 엎드린 자세를 취하고 있으며, 좌측 전지와 후지는 몸 아래로 접힌 상태입니다. 늑골 좌측에는 주황색의 비교적 큰 덩어리형 구조가 관찰되는데, 이는 각력질 응회암이 응고·재결정화되며 형성된 퇴적성 결핵체(concretion)로 추정됩니다. 이 화석은 인위적인 복원이 이루어지지 않은 자연 상태의 골격이며, 다른 개체의 골격을 혼합한 Composite 작업 또한 이루어지지 않은 표본입니다.",
   "locality": "Yixian Fm., Liaoning, China",
   "size": "37.5 × 20 cm (모암 42 × 31.5 × 9 cm)",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "Psittacosaurus, a Cretaceous plant-eating dinosaur buried suddenly in volcanic ash and preserved almost complete.",
+   "desc": "Psittacosaurus is an early ceratopsian dinosaur of the Early Cretaceous. A small herbivore that flourished across Asia, it had a strong, hard beak, as its name 'parrot lizard' suggests. It belongs to the early relatives of great horned dinosaurs such as Triceratops, but instead of horns and frills it kept a nimble, two-legged body. Traces of stiff bristles on the upper tail of some specimens have made it a key to understanding the evolution of feathers, and it ground tough plants with gastroliths, stones in its stomach, rather than with its teeth. Fossils showing groups of young cared for together suggest it also had a complex social life.\n\nMany species are known from northern and southeastern Asia, and fossils are especially abundant in Liaoning Province, China. This specimen was rapidly buried and preserved in volcanic ash and pyroclastic sediment from an eruption, conditions that keep a dinosaur's original form intact. The skeleton is nearly complete. The animal lies crouched on its belly, with its left fore and hind limbs folded beneath the body. A fairly large orange lump beside the left ribs is thought to be a sedimentary concretion formed as brecciated tuff hardened and recrystallized. The skeleton is in its natural state with no artificial restoration, and it is not a composite assembled from other individuals."
+  }
  },
  {
   "code": "PL-C-031",
@@ -573,7 +680,11 @@
   "desc": "이 화석은 약 1억 1천만 년 전 백악기 초기, 고대 잠자리 화석입니다. 형성층은 당시 호수나 얕은 바다였던 환경 덕분에 곤충처럼 연약한 생물조차도 정교하게 보존되는 것으로 잘 알려져 있습니다. 이 표본의 가장 큰 특징은 잠자리의 생명이라 할 수 있는 날개 맥과 가느다란 몸체의 구조가 마치 어제 박제된 것처럼 선명하게 남아 있다는 점입니다. 곤충 화석은 아주 미세한 지각 변동에도 파손되기 쉬워 온전한 형태를 찾기 극히 어려운데, 이 화석은 머리와 가슴, 배는 물론 날개의 미세한 무늬까지 보존되어 학술적으로도 매우 귀한 가치를 지닙니다. 현대의 잠자리와 비교했을 때 형태적으로 큰 차이가 없어 보이지만, 이는 1억 년이라는 긴 시간 동안 잠자리가 이미 완성된 비행 생체 구조를 유지해 왔음을 증명하는 진화의 산증인입니다. 옅은 갈색의 모암 위에 섬세하게 찍힌 잠자리의 자태는 태고의 공기를 가르던 찰나의 순간을 영원히 박제한 듯한 예술적 심미성까지 제공합니다.",
   "locality": "Crato Fm., Nova Olinda, Brazil",
   "size": "4.8 × 3.6 cm (모암 13.8 × 14.2 × 1 cm)",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A beautiful fossil dragonfly from the Early Cretaceous.\nThe wing veins and slender body are clearly preserved.",
+   "desc": "This is a fossil dragonfly from the Early Cretaceous, about 110 million years ago. Its formation, laid down in a lake or shallow sea, is well known for preserving even delicate insects in fine detail. The most remarkable thing about this specimen is that the wing veins, the life of a dragonfly, and its slender body are as clear as if it had been mounted yesterday. Insect fossils are easily damaged by the slightest movement of the earth and are rarely found whole, but this one preserves the head, thorax and abdomen and even the fine pattern of the wings, giving it real scientific value. It looks little different from a modern dragonfly, which is living proof that dragonflies already had a fully developed flight design and kept it for 100 million years. Delicately imprinted on the pale brown rock, the dragonfly also has an artistic beauty, as if a moment of flight through ancient air had been captured forever."
+  }
  },
  {
   "code": "PL-C-036-A",
@@ -590,7 +701,8 @@
    "img/PL-C-036-A-2.jpg",
    {
     "src": "img/PL-C-036-A-3.jpg",
-    "cap": "흘러내리는 수액 속에 갇히는 모기의 상상도"
+    "cap": "흘러내리는 수액 속에 갇히는 모기의 상상도",
+    "cap_en": "A mosquito caught in flowing resin (artist's impression)"
    }
   ],
   "summary": "공룡이 번성하던 9,900만 년 전 미얀마의 나무 수지가 굳어 만들어진 진품 호박입니다.\n속에 갇힌 작은 곤충은 다리의 가시와 더듬이 마디까지 선명하게 보존되어 있습니다.",
@@ -600,7 +712,11 @@
   "rest": "무복원",
   "videos": [
    "2s7QD29ksiE"
-  ]
+  ],
+  "en": {
+   "summary": "Genuine amber formed from tree resin in Myanmar 99 million years ago, when dinosaurs thrived.\nThe small insect inside preserves even the spines on its legs and the segments of its antennae.",
+   "desc": "Amber is fossilized tree resin, the sap of ancient trees hardened underground under great pressure. This specimen is genuine Burmese amber formed 99 million years ago. The black specks are remains of plants and insects of that time. It was a hothouse period with very high global temperatures and the height of the age of dinosaurs. Flowering plants were just beginning to diversify rapidly, so Burmese amber from this time contains rare inclusions such as early flowers and fruits and even the tail of a feathered dinosaur.\n\nThis piece holds a clearly preserved small insect. Insects in amber from the age of dinosaurs are the real-life inspiration for Jurassic Park and one of the themes collectors around the world love most. Living alongside the great reptiles of its day, this tiny insect is preserved down to the fine structure of its legs and wings. Under an optical microscope you can see the spines on its legs, the hairs on its back, the veins of its wings and the segments of its antennae."
+  }
  },
  {
   "code": "PL-C-036-B",
@@ -623,7 +739,11 @@
   "rest": "무복원",
   "videos": [
    "_iABiEDpsuk"
-  ]
+  ],
+  "en": {
+   "summary": "Amber containing a centipede trapped in tree resin in a Myanmar forest.\nCentipedes are very rarely caught in amber, and this one preserves even its leg and antenna segments.",
+   "desc": "This natural amber captures an ecosystem from about 99 million years ago, in the Late Cretaceous, when dinosaurs roamed the land. Amber from the Hukawng Valley in Kachin State, Myanmar, preserves the tropical rainforest of that time in the finest detail and greatest richness, making it one of the most valued fossil sources in paleontology. The animal inside is a centipede of the family Scolopendridae, a distant relative of the large centipedes we see today. Scolopendrid centipedes in amber are extremely rare. Unlike flying mosquitoes and flies or spiders crawling on trees, centipedes live in dark, damp places under leaf litter, in rock crevices and in the soil, so the chance of one touching sticky resin flowing down a tree is very small. Centipedes are also strong and flexible enough to pull free from most resin. A centipede fully trapped in a piece only 19 × 16 mm suggests either a very young individual or an unusual event in which thick resin engulfed it all at once. Its twisting posture at the moment of capture is preserved, and although the amber is only about a centimeter across, every leg and antenna segment survives intact across 99 million years."
+  }
  },
  {
   "code": "PL-C-003",
@@ -644,7 +764,11 @@
   "desc": "중생대 백악기 레바논 지역의 해양 지층에서 주로 발견되는 화석 새우입니다. 이 화석이 고생물학자들과 수집가들에게 사랑받는 이유는 단순히 오래되었기 때문이 아니라,  현생 보리새우류와 비교했을 때 외형적 차이가 거의 없기 때문입니다. 긴 뿔, 섬세한 다리, 부채꼴 모양의 꼬리 마디 등 현대의 새우가 가진 신체 구조를 이미 9,500만 년 전에 완성하고 있었습니다. 그리고 이 화석은 화석화 과정에서 미세한 유기 구조가 인산염 광물로 치환되는 '인산화 작용'을 거쳤는데, 이 광물질이 특정 파장의 자외선(UV)에 반응하여 눈부신 노란색이나 연두색 빛을 내뿜게 됩니다. 백악기 당시에도 새우는 바다 생태계에서 먹이사슬의 허리 역할을 하며, 바닥 청소부이자 상위 포식자들의 주요 먹이원이었을 것으로 추정됩니다.",
   "locality": "Sannine Fm., Hjoula, Lebanon",
   "size": "9.5 × 10 × 1 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A fossil shrimp from the Cretaceous seas of Lebanon.\nIt looks almost identical to living shrimp and glows bright yellow under UV light.",
+   "desc": "This fossil shrimp comes from Cretaceous marine rocks in Lebanon. Paleontologists and collectors love it not simply because it is old but because it looks almost the same as modern penaeid shrimp. The long rostrum, delicate legs and fan-shaped tail show that the modern shrimp body plan was already complete 95 million years ago. During fossilization, its fine organic structures were replaced by phosphate minerals (phosphatization), and these minerals glow brilliant yellow or yellow-green under certain wavelengths of ultraviolet (UV) light. In the Cretaceous, shrimp were a middle link in the marine food chain, cleaning the sea floor and serving as a main food source for larger predators."
+  }
  },
  {
   "code": "PL-C-019-B",
@@ -665,7 +789,11 @@
   "desc": "이 표본은 아성체 스피노사우루스의 앞발톱 화석 입니다. 스피노사우루스는 다른 수각류 공룡들과 달리 앞다리가 매우 발달하였으며, 손가락에는 웅장하고 날카로운 발톱이 자리 잡고 있었습니다. 본 표본은 12.4 cm (곡면 13.3 cm)라는 직선 길이를 자랑하며, 발톱 특유의 완만한 곡선미와 매끄러운 측면 홈(Blood groove)이 명확하게 보존되어 있습니다. 곡선의 휘어짐을 고려할 때, 앞발의 첫번째 발톱으로 판단되며, 발톱에 존재하는 홈은 살아있을 당시 혈관과 신경이 지나가고 케라틴(Keratin) 껍질이 단단히 정착하도록 돕는 구조였습니다. 케라틴 피복이 존재했던 생전에는 실제 발톱 길이가 화석화된 뼈 부위보다 약 30~50% 더 길었을 것으로 추정됩니다. 수중 생태계에 최적화된 포식 도구 최근 고생물학 연구에 따르면 스피노사우루스는 반수생(Semi-aquatic) 생활을 한 대표적인 공룡입니다. 거대한 몸집과 악어처럼 길쭉한 주둥이, 선박의 키 역할을 했던 지느러미 형태의 꼬리와 함께, 강력한 힘을 지닌 앞다리와 발톱은 먹이 포획의 핵심 도구였습니다. 물속에서 미끄러운 대형 미시상어(Onchopristis)나 대형 어류를 움켜쥐고 찢어내거나, 육상에서 사냥감을 제압할 때 이 날카로운 앞발톱이 결정적인 역할을 수행했습니다.\n\n화석 시장에 유통되는 대형 수각류의 발톱 화석 중 다수는 발굴 과정에서 파손되어 레진(Resin)을 채우거나, 여러 조각을 붙여 복원(Restoration)하는 경우가 흔합니다. 그러나 본 표본은 복원이 들어가지 않은 자연 그대로의 상태를 유지하고 있습니다. 뿌리부터 뾰족한 끝부분까지 고유의 곡률과 형태가 일그러짐 없이 선명하게 보존되어 있습니다.  모로코 켐켐 층군의 특유한 붉은 사암 지층 속에서 수천만 년 동안 지층의 압력을견뎌내며 형태적 완성을 이뤄낸 드문 우수 표본입니다.",
   "locality": "Kem Kem Beds, Morocco",
   "size": "직선 12.4 cm, 곡선 13.3 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A Spinosaurus hand claw with a smooth, beautifully curved profile.",
+   "desc": "This is a hand claw of a subadult Spinosaurus. Unlike other theropods, Spinosaurus had very well-developed forelimbs with large, sharp claws on its fingers. This specimen measures 12.4 cm in a straight line (13.3 cm along the curve), and the gentle curve and smooth side groove (blood groove) typical of claws are clearly preserved. Judging from its curvature, it is the first claw of the hand. In life, the groove carried blood vessels and nerves and helped anchor the keratin sheath. With the keratin sheath in place, the claw would have been about 30 to 50% longer than the fossil bone. A tool built for an aquatic life: recent research shows that Spinosaurus was a semi-aquatic dinosaur. Together with its huge body, crocodile-like snout and fin-like tail that worked like a rudder, its powerful forelimbs and claws were key tools for catching prey. These sharp claws played a decisive role in gripping and tearing slippery sawfish (Onchopristis) and other large fish in the water, or in overpowering prey on land.\n\nMany large theropod claws on the fossil market were broken during excavation and filled with resin or restored from several pieces. This specimen, however, is in its natural state with no restoration. Its curvature and shape are preserved crisply and without distortion from base to tip. It is a rare, high-quality specimen that kept its form under the pressure of the red sandstone of Morocco's Kem Kem Group for tens of millions of years."
+  }
  },
  {
   "code": "PL-C-019-C",
@@ -691,9 +819,14 @@
   "videos": [
    {
     "id": "VNRNQWgBCJQ",
-    "cap": "스피노사우루스 복원도"
+    "cap": "스피노사우루스 복원도",
+    "cap_en": "Reconstruction of Spinosaurus"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A beautiful tooth of Spinosaurus, which roamed the rivers of Cretaceous North Africa.\nWith almost no cracks and well-preserved enamel, this tooth is thick and heavy.",
+   "desc": "Spinosaurus was a giant theropod that thrived along the rivers and coastlines of North Africa in the mid-Cretaceous. It is known for the great sail on its back and its long, crocodile-like snout, and recent research shows it lived a semi-aquatic life between water and land. Its enormous size and unique ecological role make it important both scientifically and to the public. Its teeth in particular are key clues to how Spinosaurus hunted and lived. The clear vertical ridges on this tooth are typical of Spinosaurus. They helped grip slippery prey such as fish and spread the pressure of the bite. The fine serrations preserved along the edges show that it was also a deadly tool for cutting flesh. Unlike the flat, blade-like teeth of most theropods, Spinosaurus teeth are nearly conical. This shape is ideal for snatching fish and shows evolution similar to that of crocodiles."
+  }
  },
  {
   "code": "PL-C-027",
@@ -711,7 +844,8 @@
    "img/PL-C-027-3.jpg",
    {
     "src": "img/PL-C-027-4.jpg",
-    "cap": "카르카로돈토사우루스 복원도"
+    "cap": "카르카로돈토사우루스 복원도",
+    "cap_en": "Reconstruction of Carcharodontosaurus"
    }
   ],
   "summary": "백악기 북아프리카의 거대 육식공룡 카르카로돈토사우루스의 이빨입니다.\n상어 이빨처럼 납작한 칼날 모양에 가장자리의 톱니까지 뚜렷하게 남아 있습니다.",
@@ -721,7 +855,11 @@
   "rest": "무복원",
   "videos": [
    "_94h2MuIpAs"
-  ]
+  ],
+  "en": {
+   "summary": "A tooth of Carcharodontosaurus, a giant meat-eating dinosaur of Cretaceous North Africa.\nIts flat, shark-like blade still shows clear serrations along the edges.",
+   "desc": "Carcharodontosaurus was a giant theropod that ruled as the apex predator of North Africa in the mid-Cretaceous. Its name means 'shark-toothed lizard,' because its teeth resemble those of today's great white shark. At about 12 to 13 m long, it rivaled Tyrannosaurus and Giganotosaurus in size. Its brain was relatively small for its huge skull, but well-developed olfactory nerves suggest it was specialized for tracking prey over large areas. This tooth measures 4.75 inches (about 12 cm), the largest of its kind in Korea. Its size suggests it came from the upper tooth row of an adult. The tooth is a flattened blade, a shape built not for crushing bone but for slicing flesh to cause heavy blood loss. The serrations along its edges are clearly visible to the naked eye and helped it cut efficiently through tough dinosaur hide. The curve and preservation from crown to near the root carry information essential for understanding the diversity of giant theropods of the time."
+  }
  },
  {
   "code": "PL-C-033",
@@ -740,7 +878,8 @@
    "img/PL-C-033-4.jpg",
    {
     "src": "img/PL-C-033-5.jpg",
-    "cap": "아벨리사우루스 복원도"
+    "cap": "아벨리사우루스 복원도",
+    "cap_en": "Reconstruction of Abelisaurus"
    }
   ],
   "summary": "북아프리카의 최상위 포식자 중 하나였던 아벨리사우루스류의 이빨입니다.\n검은 이빨이 청회색 사암에 박힌 채 발견되어 아름다운 색의 대비를 보여줍니다.",
@@ -750,7 +889,11 @@
   "rest": "무복원",
   "videos": [
    "05EhAle02bs"
-  ]
+  ],
+  "en": {
+   "summary": "A tooth of an abelisaurid, one of the top predators of North Africa.\nThe black tooth set in blue-gray sandstone makes a beautiful contrast of color.",
+   "desc": "This is a tooth of an abelisaurid, one of the top predators of North Africa about 95 million years ago. The black tooth was found set in hard blue-gray sandstone, a striking natural contrast of color. Abelisaurus was a predator about 7 to 9 m long with a long skull of about 85 cm that was nonetheless very light. Unlike its relative Majungasaurus, whose low, blunt crowns and strong bite were specialized for crushing bone, Abelisaurus had relatively tall crowns compressed side to side like blades. About 11 to 15 fine serrations per 5 mm line the carinae, an adaptation for slicing through hide and muscle like a knife rather than crushing it. In the Late Cretaceous of North Africa, Spinosaurus, Carcharodontosaurus and abelisaurids coexisted by dividing up their food. Spinosaurus took large fish in the water, Carcharodontosaurus large plant-eating dinosaurs on land, and abelisaurids smaller, agile prey. With their habitats and prey so clearly separated, the three predators avoided needless competition and lived together in one ecosystem."
+  }
  },
  {
   "code": "PL-C-005",
@@ -767,14 +910,19 @@
    "img/PL-C-005-2.jpg",
    {
     "src": "img/PL-C-005-3.jpg",
-    "cap": "세그노사우루스 복원도"
+    "cap": "세그노사우루스 복원도",
+    "cap_en": "Reconstruction of Segnosaurus"
    }
   ],
   "summary": "백악기 후기 중국 허난성에서 발굴된 세그노사우루스의 알로 추정되는 화석입니다.\n크로아상처럼 얇은 껍데기가 겹겹이 벗겨진 독특한 질감이 특징입니다.",
   "desc": "이 화석은 약 8,000만 년 전 백악기 후기 중국 허난성 가오거우 층에서 발굴된 공룡 알 화석 입니다. 이 표본은 거대한 발톱을 가진 초식성 수각류인 세그노사우루스(Segnosaurus)의 알로 추정됩니다. 표면은 잘 구워진 크로아상처럼 얇은 껍질이 결을 따라 겹겹이 벗겨지는 듯한 질감이 특징입니다. 일반적인 공룡 알에서 보이는 돌기나 구멍 대신 이러한 박리 현상이 두드러지는 이유는, 풍화와 지압으로 인해 껍데기 최외곽층이 탈락하고 내부의 세밀한 단면 층이 드러났기 때문입니다. 회백색의 껍데기 곳곳에는 붉은색 산화철 흔적이 남아 있으며, 지각 압력으로 인해 약간 납작해진 타원형을 띠고 있습니다. 표면의 미세한 균열과 독특한 박리 현상은 고생물 화석의 원형을 잘 보여주는 표본입니다.",
   "locality": "Gaogou Fm., Hunan, China",
   "size": "10.5 × 6.5 × 10.5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A Late Cretaceous egg from Henan, China, thought to belong to Segnosaurus.\nIts thin shell peels away in layers like a croissant, giving it a distinctive texture.",
+   "desc": "This dinosaur egg was excavated from the Gaogou Formation of Henan, China, and dates to the Late Cretaceous, about 80 million years ago. It is thought to be the egg of Segnosaurus, a plant-eating theropod with huge claws. Its surface peels away in thin layers along the grain, like a well-baked croissant. Instead of the bumps and pores seen on typical dinosaur eggs, this flaking stands out because weathering and pressure removed the outermost layer of shell and exposed the fine inner layers. Traces of red iron oxide remain on the gray-white shell, and the egg is a slightly flattened oval from the pressure of the overlying rock. Its fine cracks and distinctive flaking make it a good example of an egg fossil in its natural state."
+  }
  },
  {
   "code": "PL-C-017",
@@ -791,14 +939,19 @@
    "img/PL-C-017-2.jpg",
    {
     "src": "img/PL-C-017-3.jpg",
-    "cap": "하드로사우루스 복원도"
+    "cap": "하드로사우루스 복원도",
+    "cap_en": "Reconstruction of a hadrosaur"
    }
   ],
   "summary": "오리주둥이를 가진 초식공룡 하드로사우루스류의 둥지 화석입니다.\n껍데기 표면의 미세한 돌기와 숨구멍은 습한 둥지 속에서 새끼가 숨 쉬도록 도왔습니다.",
   "desc": "이 화석화된 알은 하드로사우루스류 공룡의 것입니다. 하드로사우루스류(\"거대한 도마뱀\"이라는 뜻)는 오리주둥이를 가진 초식 공룡으로, 둥지에 12개 이상의 알을 낳습니다. 하드로사우루스류의 알은 일반적으로 구형(Spherical)에 가까운 형태를 띱니다. 이는 수각류 공룡의 알이 길쭉한 타원형인 것과 대조되는 지점으로, 알의 지름은 종에 따라 차이가 있으나 대략 10~20 cm 내외입니다. 가장 주목할 부분은 알껍데기(Eggshell)의 표면 구조입니다. 육안으로 관찰했을 때 미세한 돌기들이 불규칙하게 분포되어 있는데, 이는 단순히 장식적인 요소가 아니라 배아의 생존을 위한 고도의 공학적 설계입니다. 이 돌기들 사이에는 수많은 미세 기공(Pores)이 존재하며, 이를 통해 알 내부의 태아가 호흡하고 수분을 조절했습니다. 하드로사우루스는 주로 습한 퇴적층에 둥지를 틀었기 때문에, 이러한 기공 구조는 태아가 질식하거나 건조해지는 것을 방지하는 결정적인 역할을 했습니다. 대부분의 알껍질은 발굴 그대로 보존되어 있으며, 일부의 알 껍질만 재부착 수리(repair) 되었습니다.\n\n하드로사우루스류 알 화석이 발견되는 지층에서는 종종 수십 개의 알이 일정한 간격을 두고 배치된 둥지(Nest) 구조가 함께 발견됩니다. 이는 이들이 단독 생활이 아닌 거대한 무리를 지어 번식했음을 시사합니다. 특히 이들은 알을 낳고 방치하는 것이 아니라 부화할 때까지 둥지를 지키고, 새끼가 일정 크기로 자랄 때까지 먹이를 물어다 주는 양육 행위를 했던 것으로 추정됩니다. 알 화석의 배열 상태를 분석해 보면 어미가 알을 밟지 않도록 세심하게 배치한 흔적을 찾을 수 있는데, 이는 파충류보다는 조류나 포유류에 가까운 고등한 사회적 지능을 가졌음을 암시합니다.",
   "locality": "Gaogou Fm., Hunan, China",
   "size": "15 × 13 × 13 cm (모암 36 × 30 × 10 cm)",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A nest of eggs from a duck-billed hadrosaur.\nTiny bumps and pores on the shell helped the embryo breathe inside a damp nest.",
+   "desc": "These fossilized eggs belong to a hadrosaur. Hadrosaurs ('bulky lizards') were duck-billed plant-eating dinosaurs that laid a dozen or more eggs in a nest. Their eggs are generally close to spherical, in contrast to the elongated oval eggs of theropods, and range from about 10 to 20 cm across depending on the species. The most notable feature is the surface of the eggshell. Tiny bumps are scattered irregularly over it, and they are not decoration but a sophisticated design for the embryo's survival. Between the bumps are countless fine pores through which the embryo breathed and regulated moisture. Because hadrosaurs nested mainly in damp sediment, these pores were crucial in keeping the embryo from suffocating or drying out. Most of the shell is preserved as excavated, and only some fragments have been reattached (repaired).\n\nRock layers that yield hadrosaur eggs often contain nests with dozens of eggs laid at regular intervals. This suggests they bred in large colonies rather than alone. They are thought not to have abandoned their eggs but to have guarded the nest until hatching and brought food to the young until they reached a certain size. The arrangement of the eggs shows signs that the mother placed them carefully so as not to step on them, hinting at a social intelligence closer to that of birds or mammals than to other reptiles."
+  }
  },
  {
   "code": "PL-C-022",
@@ -814,14 +967,19 @@
    "img/PL-C-022-1.jpg",
    {
     "src": "img/PL-C-022-2.jpg",
-    "cap": "기간토랍토르 복원도"
+    "cap": "기간토랍토르 복원도",
+    "cap_en": "Reconstruction of Gigantoraptor"
    }
   ],
   "summary": "백악기 후기 아시아에 살았던 거대한 깃털공룡 기간토랍토르의 알 화석입니다.\n몸무게 2톤에 부리와 깃털을 가진 이 공룡은 거대한 새를 닮았습니다.",
   "desc": "이 화석은 중생대 백악기 후기(약 8,000만 년 전), 아시아 대륙을 호령했던 거대 수각류 공룡인 기간토랍토르(Gigantoraptor)의 알 화석입니다. 이 종 이름의 의미는 '거대한 약탈자'이지만, 겉모습은 무시무시한 포식자보다는 거대한 '새'에 훨씬 가깝습니다. 몸길이는 약 8 m, 몸무게는 2 톤에 달하며, 타조를 연상시키는 긴 목과 다리를 가졌으며, 온몸은 화려한 깃털로 덮여 있었을 것으로 추정됩니다. 머리에는 이빨 대신 강력한 부리가 달려 있었습니다. 아마, 딱딱한 알이나 열매를 깨 먹거나, 작은 동물 또는 식물을 섭취하며 살았을 것입니다. 큰 덩치에도 불구하고 뒷다리가 길어 상당히 빠른 속도로 달릴 수 있었습니다. 2005년 중국에서 화석이 발견되었을 당시 학계는 큰 충격을 받았습니다. \"공룡이 조류로 진화하며 크기가 작아졌다\"는 일반적인 가설을 뒤집고, 조류형 공룡도 얼마든지 거대해질 수 있음을 증명했기 때문입니다. 비록 날지는 못했지만, 부리와 깃털을 가진 독특한 진화의 정점을 보여주는 공룡입니다.",
   "locality": "Gaogou Fm., Hunan, China",
   "size": "모암 52 × 21 × 13 cm",
-  "rest": ""
+  "rest": "",
+  "en": {
+   "summary": "An egg of Gigantoraptor, a giant feathered dinosaur of Late Cretaceous Asia.\nWeighing 2 tonnes, with a beak and feathers, it resembled an enormous bird.",
+   "desc": "This is an egg of Gigantoraptor, a giant theropod that ruled Asia in the Late Cretaceous, about 80 million years ago. Its name means 'giant plunderer,' but it looked far more like a giant bird than a fearsome predator. About 8 m long and weighing 2 tonnes, it had a long neck and legs like an ostrich and was probably covered in showy feathers. Instead of teeth it had a strong beak. It may have cracked hard eggs or fruit, or eaten small animals and plants. Despite its size, its long hind legs let it run quite fast. Its discovery in China in 2005 shocked scientists. It overturned the common idea that dinosaurs shrank as they evolved toward birds and proved that bird-like dinosaurs could grow huge. Although it could not fly, it shows a unique peak of evolution, a dinosaur with a beak and feathers."
+  }
  },
  {
   "code": "PL-C-018",
@@ -842,7 +1000,11 @@
   "desc": "이 화석은 캐나다에서 기원한 아름다운 암모나이트 화석입니다. 이 표본의 핵심 가치는 껍질 표면이 보석학적 등급의 애몰라이트(Ammolite)로 치환되었다는 점에 있습니다. 수천만 년 동안 지층의 강력한 압력과 화학적 작용을 거치며 아라고나이트 층이 광학적 간섭 현상을 일으켜, 마치 오팔처럼 찬란한 무지갯빛 광채를 내뿜는 것이 특징입니다. 물론 마다가스카르에서도 이와 같은 무지개 빛깔의 암모나이트 화석이 발굴되고 있으나, 오로지 캐나다 앨버타주에서 채굴되는 암모나이트 화석만이 공식적으로 '애몰라이트'로 인정받고 있습니다.\n\n이러한 애몰라이트를 공식적으로 인증받기 위해서는 몇 가지 엄격한 기준을 충족해야 합니다. 우선, 색상의 다양성과 채도가 중요합니다. 붉은색과 녹색을 넘어 희귀한 청색이나 자색이 관찰될수록 최상급 등급으로 분류됩니다. 또한, 보석의 표면이 갈라진 형태를 뜻하는 드래곤 스킨(Dragon Skin) 패턴의 선명도와 인위적인 색상 보강이 없는지 확인하는 분광 분석 및 굴절률 측정을 통해 진품 여부를 가려냅니다. 애몰라이트 화석 중에는 껍질 표면에 정체 모를 날카로운 구멍이나 함몰된 흔적이 발견되는 경우가 많습니다. 이는 단순한 파손이 아니라, 당대 바다의 최상위 포식자였던 모사사우루스(Mosasaurus)의 날카로운 이빨 배열과 정확히 일치하며, 이를 통해 고생물학자들은 당시의 먹이사슬 구조를 파악합니다.",
   "locality": "Bearpaw Fm., Alberta, Canada",
   "size": "12 × 10 × 3 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "An ammonite from Alberta, Canada, whose shell has turned into a gemstone.\nA beautiful specimen that flashes rainbow colors like opal.",
+   "desc": "This is a beautiful ammonite from Canada. Its key value lies in a shell surface replaced by gem-quality ammolite. Over tens of millions of years of pressure and chemical change, the aragonite layers came to produce optical interference, giving off brilliant rainbow colors like opal. Iridescent ammonites are also found in Madagascar, but only ammonites mined in Alberta, Canada, are officially recognized as 'ammolite.'\n\nTo be officially certified as ammolite, a piece must meet several strict standards. Range and saturation of color matter first. Beyond red and green, the more rare blue or violet appears, the higher the grade. Authenticity is checked through the clarity of the 'dragon skin' pattern, the cracked look of the surface, and through spectral analysis and refractive index measurements that confirm no artificial color enhancement. Many ammolite fossils carry sharp holes or dents of unknown origin on the shell. These are not simple damage. They match exactly the tooth rows of the Mosasaurus, the top predator of the sea at the time, and help paleontologists reconstruct the food chain of the day."
+  }
  },
  {
   "code": "PL-C-041",
@@ -860,7 +1022,8 @@
    "img/PL-C-041-3.jpg",
    {
     "src": "img/PL-C-041-4.jpg",
-    "cap": "살타사우루스 복원도"
+    "cap": "살타사우루스 복원도",
+    "cap_en": "Reconstruction of Saltasaurus"
    }
   ],
   "summary": "아르헨티나에 살았던 목긴공룡 살타사우루스의 알껍데기 파편입니다.\n알 속 새끼가 숨 쉬던 숨구멍이 맨눈으로도 또렷하게 보입니다.",
@@ -871,7 +1034,11 @@
   "videos": [
    "iqooF449f-0",
    "a9xRcdey_UQ"
-  ]
+  ],
+  "en": {
+   "summary": "Eggshell fragments of Saltasaurus, a long-necked dinosaur that lived in Argentina.\nThe pores through which the embryo breathed are clearly visible to the naked eye.",
+   "desc": "These are eggshell fragments of Saltasaurus, a sauropod (long-necked dinosaur) that lived in what is now Argentina about 70 million years ago. Its name means 'lizard from Salta,' after the region of Argentina where it was first found. A titanosaur, it is known for the bony osteoderms on its back. Such armor was once thought to exist only in armored dinosaurs, but Saltasaurus showed that sauropods also had a hard covering. In this specimen the shell's pore system, which let the embryo breathe inside the egg, is developed like a sponge and is clearly visible to the naked eye.\n\nThe tiny holes we see on the eggshell are not just on the surface. Each pore leads into a fine channel that passes through the full thickness of the shell. Seen in cross-section under high magnification, these channels run like thin columns or tunnels down to the inner membrane. An embryo needs oxygen from outside and must release the carbon dioxide it produces. The channels from surface pores through the shell acted as a ventilation system, letting air move in and out. As it grows the embryo also needs water, but the egg must not dry out. The pore structure kept moisture at the right level and prevented too much evaporation. In Saltasaurus this structure was so developed that it can be seen without magnification, which some interpret as an adaptation to protect the embryo in the dry environment of South America at the time."
+  }
  },
  {
   "code": "PL-C-035",
@@ -888,14 +1055,19 @@
    "img/PL-C-035-2.jpg",
    {
     "src": "img/PL-C-035-3.jpg",
-    "cap": "스트루티오사우루스 복원도"
+    "cap": "스트루티오사우루스 복원도",
+    "cap_en": "Reconstruction of Struthiosaurus"
    }
   ],
   "summary": "프랑스 남부의 포도밭 지층에서 발견된 백악기 공룡알 카이라노올리투스입니다.\n작은 갑옷공룡의 알로 추정되며 껍데기가 발굴 당시 그대로 남아 있습니다.",
   "desc": "복원되지 않은 이 공룡알 화석은 프랑스 남부 랑그독 루시용(Languedoc-Roussillon) 지역의 포도밭 지층에서 발견되었습니다. 이곳은 유럽 내에서도 백악기 공룡들의 거대한 번식지로 손꼽히며, 주로 티타노사우루스류(용각류)의 둥근 알들이 대량으로 발견됩니다. 그러나 본 표본인 카이라노올리투스(Cairanoolithus)는 흔한 용각류의 알들과는 궤를 달리합니다. 용각류의 알보다 발견 빈도가 낮을 뿐만 아니라, 그 형태적 특이성으로 인해 초기 연구 당시에는 대형 조류나 미분류 파충류의 것으로 오인되기도 했을 만큼 학술적 가치가 매우 높은 화석입니다. 더불어 이 화석에 있는 알 껍질은 발굴 후 재부착 된것이 아닌, 발굴 그대로 온전한 상태로 보존되어 있습니다.\n\n형태 및 해부학적 특징 본 표본의 가장 두드러진 특징은 비대칭적 타원형 구조입니다. 이는 축구공 모양에 가까운 용각류의 알과는 완전히 대조되는 지점으로, 산란 당시의 생물학적 특성과 둥지 환경에 적응한 결과로 해석됩니다. 난각(알껍데기) 표면에는 미세한 결절(Nodes)들이 매우 촘촘하고 균일하게 배열되어 있습니다. 이 섬세한 표면 구조는 고배율 관찰 시 육안으로도 확인 가능하며, 난각의 두께는 약 2~3mm로 매우 견고하게 형성되어 있습니다. 이러한 기공과 돌기 구조는 알 내부의 태아가 호흡하기에 최적화된 설계를 보여줍니다.\n\n최근의 고생물학적 연구와 미세 구조 분석에 따르면, 이 알의 주인공은 거대 용각류가 아닌 곡룡류(Ankylosauria)인 스트루티오사우루스(Struthiosaurus)로 추정됩니다. 스트루티오사우루스는 몸 전체가 단단한 골편으로 덮인 갑옷공룡으로, 당시 유럽 대륙이 여러 섬으로 나뉘어 있던 환경에서 '도서 왜소화' 과정을 거쳐 상대적으로 작은 체구(약 2~3m)를 가졌던 종입니다. 거대한 용각류들 사이에서 자신만의 생태적 지위를 지키며 번식했던 이 곡룡류의 알은, 당시 유럽의 복잡한 공룡 생태계와 진화 과정을 이해하는 데 없어서는 안 될 귀중한 단서입니다.",
   "locality": "Argiles Rutilantes, Languedoc-Roussillon, France",
   "size": "21 × 17 × 12 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "Cairanoolithus, a Cretaceous dinosaur egg found in vineyard strata in southern France.\nThought to be the egg of a small armored dinosaur, its shell remains just as it was excavated.",
+   "desc": "This unrestored dinosaur egg was found in vineyard strata in Languedoc-Roussillon, southern France. The area is one of Europe's great Cretaceous dinosaur nesting grounds and mostly yields large numbers of round titanosaur (sauropod) eggs. This specimen, Cairanoolithus, is different. It is found far less often than sauropod eggs, and its unusual shape led early researchers to mistake it for the egg of a large bird or an unclassified reptile, which gives it high scientific value. Its shell has not been reattached after excavation but is preserved whole, just as it was found.\n\nShape and anatomy: the most notable feature of this specimen is its asymmetrical oval shape. This contrasts completely with sauropod eggs, which are close to the shape of a soccer ball, and is read as an adaptation to the biology of laying and to the nest environment. The shell surface is covered with fine nodes arranged densely and evenly. This delicate texture can be seen under magnification, and the shell is very sturdy at about 2 to 3 mm thick. Its pores and nodes show a design optimized for the breathing of the embryo inside.\n\nRecent paleontological research and microstructure analysis suggest the egg belonged not to a giant sauropod but to the ankylosaur Struthiosaurus. Struthiosaurus was an armored dinosaur covered in hard bony plates, and on the many islands of Europe at the time it underwent island dwarfism and stayed relatively small (about 2 to 3 m). The egg of this ankylosaur, which held its own niche and bred among giant sauropods, is a precious clue to the complex dinosaur ecosystem and evolution of Europe at the time."
+  }
  },
  {
   "code": "PL-C-013",
@@ -916,14 +1088,19 @@
    "img/PL-C-013-6.jpg",
    {
     "src": "img/PL-C-013-7.jpg",
-    "cap": "할리사우루스 복원도"
+    "cap": "할리사우루스 복원도",
+    "cap_en": "Reconstruction of Halisaurus"
    }
   ],
   "summary": "백악기 말 바다를 누비던 모사사우루스의 친척 할리사우루스의 아래턱 화석입니다.",
   "desc": "할리사우루스는 백악기 말기 바다를 누볐던 모사사우루스과(Mosasauridae)의 일종으로, 거대 포식자인 모사사우루스와는 같은 가문에 속하는 친척 관계입니다. 하지만 압도적인 크기로 생태계를 평정했던 모사사우루스와 달리, 할리사우루스는 몸길이 약 3~4m 정도의 소형에서 중형급 포식자였습니다. 가장 큰 차이점은 체형과 기동성입니다. 거구의 모사사우루스가 힘으로 먹이를 제압했다면, 할리사우루스는 보다 유연하고 날렵한 몸 구조를 지녀 좁은 암초 사이나 얕은 바다를 민첩하게 누비며 작은 물고기나 오징어를 사냥했던 '해상 추격자'였습니다.\n\n본 아카이브의 표본은 할리사우루스의 강력한 저작 능력을 보여주는 하악골(아래턱) 화석입니다. 이 화석은 인위적인 복원이나 가공이 전혀 가해지지 않은 천연 골격 상태라는 점에서 희소성이 극대화됩니다. 시중의 많은 모사사우루스류 화석들이 전시 효과를 위해 석고로 형태를 보강하거나 다른 개체의 뼈를 섞는 것과 달리, 이 표본은 턱뼈의 질감과 이빨이 뿌리째 박혀 있는 배열이 발굴 당시의 원형을 그대로 간직하고 있습니다.",
   "locality": "Oulad Abdoun Basin, Khouribga, Morocco",
   "size": "36 × 12 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A lower jaw of Halisaurus, a mosasaur relative that swam the seas at the end of the Cretaceous.",
+   "desc": "Halisaurus was a member of the Mosasauridae that swam the seas at the end of the Cretaceous, in the same family as the giant predator Mosasaurus. Unlike Mosasaurus, which dominated its ecosystem through sheer size, Halisaurus was a small to medium predator about 3 to 4 m long. The biggest difference was body shape and agility. If the bulky Mosasaurus overpowered prey with strength, Halisaurus had a more flexible, nimble body and was a 'sea chaser' that darted among narrow reefs and shallow waters hunting small fish and squid.\n\nThe archive's specimen is a lower jaw that shows Halisaurus's powerful bite. Its rarity is heightened by its natural state, with no restoration or alteration. Many mosasaur fossils on the market are built up with plaster or mixed with bones from other individuals for display, but this specimen keeps the texture of the jaw bone and the row of teeth set at the roots exactly as excavated."
+  }
  },
  {
   "code": "PL-C-044",
@@ -948,7 +1125,11 @@
   "rest": "무복원",
   "videos": [
    "OKEWc407DWE"
-  ]
+  ],
+  "en": {
+   "summary": "Two Oviraptor eggs buried side by side in red sedimentary rock.\nThey show the bird-like habit of building nests and brooding eggs.",
+   "desc": "These are eggs of Oviraptor, a theropod dinosaur representative of the Late Cretaceous. They are in their natural, as-excavated state, with no artificial restoration such as filling damaged areas or reattaching shell, giving them great value both as scientific material and as a rare collector's piece.\n\nThe first thing you notice is the pair of eggs fossilized side by side. They show well the elongated oval shape rounded at both ends (Elongatoolithus) that is the most distinctive feature of oviraptor eggs. Up close, the thick, dark gray-black shell is densely covered with rough, distinct ridges and nodes. This texture is related to the pore system that once helped the embryo breathe and is a key standard for classifying dinosaur eggs. Natural cracks spreading like a web across the shell, and places where pressure has broken away pieces of shell, testify to the weight of tens of millions of years. The red sedimentary rock filling the cracks and holding the base of the eggs shows that they formed in the dry red sands of China's Nanxiong Formation. The strong contrast between the nearly black shell and the red sandstone gives the impression of a rough sculpture made by nature.\n\nThe area where these eggs were found was a vast breeding ground and habitat for oviraptorid dinosaurs. It has yielded many skeletons such as Corythoraptor, and countless mothers built nests and laid eggs on this red soil. Oviraptor was once branded an 'egg thief' because it was found near other dinosaurs' nests, but paired eggs like these reflect its habit of building nests and brooding its eggs until they hatched, like a modern bird. Isotope analysis of the eggshell shows that the average temperature when the Nanxiong Formation formed was a comfortable 22 to 27°C, and this mild climate would have made a perfect natural incubator for breeding dinosaurs."
+  }
  },
  {
   "code": "PL-C-040",
@@ -968,7 +1149,8 @@
    "img/PL-C-040-5.jpg",
    {
     "src": "img/PL-C-040-6.jpg",
-    "cap": "마준가사우루스 복원도"
+    "cap": "마준가사우루스 복원도",
+    "cap_en": "Reconstruction of Majungasaurus"
    }
   ],
   "summary": "백악기 말 고립된 섬 마다가스카르의 최상위 포식자였던 마준가사우루스의 이빨입니다.\n촘촘한 톱니로 뼈에 남은 살점까지 긁어먹으며 혹독한 가뭄을 버텨냈습니다.",
@@ -979,7 +1161,11 @@
   "videos": [
    "iioPIyMDzUg",
    "7OQNzLxwXMU"
-  ]
+  ],
+  "en": {
+   "summary": "A tooth of Majungasaurus, the top predator of the isolated island of Madagascar at the end of the Cretaceous.\nWith its fine serrations it scraped the last scraps of meat from bones to survive harsh droughts.",
+   "desc": "At the end of the Cretaceous, about 70 to 66 million years ago, Madagascar was an island completely cut off from other continents, as it is today. Majungasaurus ruled at the top of the food chain in this unique isolated ecosystem. About 7 to 8 m long and well over a tonne, it was not as huge as North America's Tyrannosaurus, but on an island without rivals it was the unchallenged top predator. Its environment was very harsh. In a semi-arid climate of extreme dry and wet seasons, severe droughts killed many animals each dry season. Majungasaurus adopted a distinctive strategy to survive. Rather than growing fast, it saved energy by growing about 40% more slowly than other theropods, taking as long as 20 years to reach adulthood. Even more remarkable are signs of cannibalism found in its fossils. When drought made food extremely scarce, it chewed on the carcasses of its own kind, bones and all, a fierce and desperate master of survival. The secret to its rule in such a harsh environment lies in the evolution of its skull and teeth.\n\nMajungasaurus teeth were specialized less for slicing prey in one stroke than for breaking bone and holding meat tightly. The serrations on the front and back edges were especially dense. Its full species name is Majungasaurus crenatissimus, and the Latin 'crenatissimus' means 'very scalloped.' Scientists named it after the distinctive rounded, blunt shape of its serrations. Studies show its serration density is about two per millimeter, much finer and sharper for its body size than that of larger carnivores such as tyrannosaurs and allosaurs. The dense serrations spread the pressure on flesh and bone evenly and acted as wedges that held the tooth firm so it would not break when prey struggled. At the same time they sawed precisely through tough hide and meat, making them the ultimate survival tool for scraping the last scraps of meat from carcasses, even the bones of its own kind, in times of drought."
+  }
  },
  {
   "code": "PL-C-B",
@@ -998,7 +1184,11 @@
   "desc": "티라노사우루스 렉스는 약 6,800만 년 전부터 6,600만 년 전까지 백악기 말 북아메리카 서부에 살았던 대형 육식공룡입니다. 속명은 '폭군 도마뱀', 종명 렉스는 라틴어로 '왕'을 뜻합니다. 당시 북아메리카는 얕은 바다로 나뉘어 있었고, 티라노사우루스는 그 서쪽의 섬 대륙 라라미디아에 살았습니다. 지금까지 발견된 가장 큰 개체는 몸길이 약 12 m, 엉덩이 높이 4 m, 몸무게 10톤에 이르렀을 것으로 추정됩니다. 가장 큰 두개골은 길이가 1.5 m가 넘으며, 모든 육상동물 가운데 가장 강한 치악력을 가졌던 것으로 알려져 있습니다. 바나나만 한 굵은 이빨로 먹잇감의 뼈까지 으스러뜨렸으며, 트리케라톱스와 에드몬토사우루스 같은 대형 초식공룡이 주된 먹이였습니다. 티라노사우루스는 소행성 충돌로 비조류 공룡이 사라지기 직전까지 살아남은 마지막 공룡 가운데 하나로, 공룡 시대의 마지막 장면을 대표하는 존재입니다.\n\n이 두개골은 '수(Sue)'와 '스탠(Stan)' 등 실제 티라노사우루스 표본을 스캔한 데이터를 조합해 만든 1:4 축척의 레플리카입니다. 길이 51 cm로, 실제 크기로 환산하면 약 2 m에 이르는 거대한 두개골에 해당합니다. 실제 이빨을 여러 번 스캔해 가장자리의 톱니까지 재현했으며, 모든 표면은 손으로 칠해 화석 특유의 질감과 색감을 살렸습니다. 마감에는 바이올린에 쓰이는 래커를 사용했고, 독일산 경목 받침과 황동 부품으로 고전적인 박물관 전시물의 분위기를 더했습니다. 아래턱은 황동 나사로 각도를 조절할 수 있어 입을 벌린 모습이나 다문 모습으로 연출할 수 있습니다. 진품 티라노사우루스 화석은 수백억 원에 거래될 만큼 구하기 어렵지만, 이 레플리카는 실제 표본의 정확한 형태를 그대로 담아 백악기 최강 포식자의 위용을 가까이에서 느낄 수 있게 해 줍니다.",
   "locality": "Hell Creek Fm., Montana, USA",
   "size": "51 × 23 × 32 cm",
-  "rest": ""
+  "rest": "",
+  "en": {
+   "summary": "A Tyrannosaurus rex skull replica.\nMade at 1:4 scale by combining the famous T. rex specimens 'Sue' and 'Stan.'",
+   "desc": "Tyrannosaurus rex was a large carnivorous dinosaur that lived in western North America at the end of the Cretaceous, from about 68 to 66 million years ago. Its genus name means 'tyrant lizard,' and rex is Latin for 'king.' North America was then divided by a shallow sea, and Tyrannosaurus lived on the western island continent of Laramidia. The largest individual found so far is estimated at about 12 m long, 4 m tall at the hips and 10 tonnes. The largest skull is over 1.5 m long, and it is thought to have had the strongest bite of any land animal. Its thick, banana-sized teeth crushed even the bones of its prey, mainly large herbivores such as Triceratops and Edmontosaurus. Tyrannosaurus was among the last dinosaurs to survive until the asteroid impact wiped out the non-avian dinosaurs, and it stands for the final scene of the age of dinosaurs.\n\nThis skull is a 1:4 scale replica made by combining scan data from real Tyrannosaurus specimens, including 'Sue' and 'Stan.' At 51 cm long, it corresponds to a giant skull of about 2 m at full size. Real teeth were scanned many times to reproduce even the serrations on their edges, and every surface was hand-painted to capture the texture and color of a fossil. It is finished with the lacquer used on violins, and a German hardwood base and brass fittings add the feel of a classic museum display. The lower jaw can be adjusted with brass screws to show the mouth open or closed. A real Tyrannosaurus fossil is so rare that it sells for tens of millions of dollars, but this replica captures the exact form of real specimens and lets you feel the presence of the Cretaceous's greatest predator up close."
+  }
  },
  {
   "code": "PL-C-025",
@@ -1026,9 +1216,14 @@
   "videos": [
    {
     "id": "3KzcOgyY-Ug",
-    "cap": "나노티라누스 복원도"
+    "cap": "나노티라누스 복원도",
+    "cap_en": "Reconstruction of Nanotyrannus"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A tooth of Nanotyrannus, a meat-eating dinosaur that roamed the Hell Creek wetlands of North America.\nWhether it is a juvenile Tyrannosaurus is still debated.",
+   "desc": "This unrestored tooth belongs to Nanotyrannus, a top predator of the Hell Creek wetland ecosystem of North America at the end of the Cretaceous, 66 million years ago. The archive's specimen is an impressive 2.2 inches (about 5.6 cm), far larger and rarer than the roughly 1-inch teeth usually found. Estimates based on tooth size put the animal at about 5 to 6 m long and 600 kg to nearly a tonne, a nimble hunter distinct from the giant Tyrannosaurus of its time. The blade-like crown clearly preserves the fine serrations typical of meat-eating dinosaurs, showing its deadly power to slice through flesh. Scientists continue to debate fiercely whether Nanotyrannus is a juvenile Tyrannosaurus rex or a separate species, and this specimen has real scientific value for revealing what Nanotyrannus truly was."
+  }
  },
  {
   "code": "PL-G-001",
@@ -1043,15 +1238,18 @@
   "photos": [
    {
     "src": "img/PL-G-001-1.jpg",
-    "cap": "좌측부터 송곳니(1개), 작은 어금니(1개), 어금니(3개)"
+    "cap": "좌측부터 송곳니(1개), 작은 어금니(1개), 어금니(3개)",
+    "cap_en": "From left: canine (1), premolar (1), molars (3)"
    },
    {
     "src": "img/PL-G-001-2.jpg",
-    "cap": "치아 사이의 빈 구멍(치조)을 바탕으로, 7~8개 가량의 치열이 있었던 것으로 추정"
+    "cap": "치아 사이의 빈 구멍(치조)을 바탕으로, 7~8개 가량의 치열이 있었던 것으로 추정",
+    "cap_en": "The empty sockets between teeth suggest a row of about 7 to 8 teeth"
    },
    {
     "src": "img/PL-G-001-3.jpg",
-    "cap": "좌측부터 어금니(3개), 작은 어금니(1개), 송곳니(1개)"
+    "cap": "좌측부터 어금니(3개), 작은 어금니(1개), 송곳니(1개)",
+    "cap_en": "From left: molars (3), premolar (1), canine (1)"
    }
   ],
   "summary": "공룡 시대에 고양이만 한 몸집을 지녔던 포유류 디델포돈의 아래턱뼈 화석입니다.\n두꺼운 턱과 구슬 같은 어금니로 조개와 거북의 껍데기까지 부수던 포식자였습니다.",
@@ -1063,9 +1261,14 @@
   "videos": [
    {
     "id": "tazfrXPoXAw",
-    "cap": "나노티라누스의 알을 깨먹는 디델포돈의 상상도"
+    "cap": "나노티라누스의 알을 깨먹는 디델포돈의 상상도",
+    "cap_en": "Didelphodon raiding a Nanotyrannus egg (artist's impression)"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A lower jaw of Didelphodon, a cat-sized mammal from the age of dinosaurs.\nWith its thick jaw and bead-like molars, this predator crushed even clam and turtle shells.",
+   "desc": "At the end of the Cretaceous, about 66 million years ago, Earth was ruled by giant dinosaurs. 'Mesozoic mammals' usually bring to mind rat- or shrew-sized animals hiding in the undergrowth at the feet of giant reptiles and catching insects at night. Indeed, most early mammals of the time were tiny, weighing only tens of grams. Didelphodon vorax, however, overturns this traditional picture. A marsupialiform mammal, Didelphodon was about 1 m long (40 to 50 cm in body length) and weighed around 5 kg, similar to a modern badger, otter or cat. It was among the largest mammals in Cretaceous North America before the dinosaur extinction (the K-Pg boundary, specimen PL-C-014), showing that Mesozoic mammals could also hold a significant middle-predator role in their ecosystems.\n\nThis fossil shows part of Didelphodon's lower jaw and teeth, its deadly weapon and the core of its survival strategy. At about 5 cm, the heavy jaw has outstanding bulk and strength for a small Mesozoic vertebrate. The lower part of the jaw is extremely thick and strong to anchor powerful jaw muscles. The surviving molars are not sharp teeth for shearing insects but thick, rounded, bead-like teeth for crushing hard shells.\n\nBiomechanical studies show that Didelphodon's bite force for its body weight ranks among the highest of any living carnivorous mammal, and it probably ate clams, crustaceans and hard-shelled turtles of rivers and floodplains, and even the bones of other animals.\n\nThe Hell Creek Formation of Montana, where this specimen was found, captures the rich ecosystem of the very end of the Cretaceous, just before the K-Pg extinction. There Didelphodon lived alongside iconic Late Cretaceous dinosaurs and interacted with them directly. It had to dodge the agile predator Nanotyrannus (specimen PL-C-025) racing through the forest after small prey, and it probably met or competed for habitat and food in the undergrowth with Anzu wyliei (PL-C-034), a large theropod with a strange crest and sharp beak. Didelphodon was not merely prey. With its strong bite and heavy jaw, it was an opportunistic carnivore that raided dinosaur nests to crack eggs and hunted newly hatched theropods and ornithopods, playing its own part in the ecosystem.\n\nThe photos and information for this specimen are based on material provided by its owner and are not the result of an in-person examination by ParkLab Fossil Archive.\n\nAccordingly, the accuracy of the information is not guaranteed, and all responsibility for private transactions rests with the parties involved."
+  }
  },
  {
   "code": "PL-C-034",
@@ -1088,9 +1291,14 @@
   "videos": [
    {
     "id": "TL7yBU4jgBI",
-    "cap": "안주 와일리에이 복원도"
+    "cap": "안주 와일리에이 복원도",
+    "cap_en": "Reconstruction of Anzu wyliei"
    }
-  ]
+  ],
+  "en": {
+   "summary": "A hand claw and finger bone of Anzu, the feathered dinosaur nicknamed the 'chicken from hell.'\nWith a beak instead of teeth, it shows dinosaurs on their way to becoming birds.",
+   "desc": "This specimen is the second hand claw and phalanx of Anzu wyliei, a dinosaur that had no teeth and relied on the strength of its hands instead. It is a precious, unrestored fossil. Anzu is the dinosaur that best represents the unusual evolutionary variety of the Hell Creek ecosystem. It is important evidence that dinosaurs were not simply giant reptiles but passed through a transition toward modern birds.\n\nWhile most theropods (meat-eating dinosaurs) hunted with sharp teeth, Anzu lost its teeth entirely and developed a hard, horny beak like a modern bird. This shows a new way of feeding by pecking and cutting, like a bird, rather than chewing. Anzu's hand is also very similar to the wing bones of modern birds. It was no longer simply a foreleg but a forerunner of the wing, used not for flight but probably for courtship or display. With its feathered body, its crest and above all its powerful horny beak in place of sharp teeth, this strange-looking predator earned the nickname 'chicken from hell' from scientists and the public. Anzu shared its habitat with Tyrannosaurus rex and Nanotyrannus and was very likely one of their main prey."
+  }
  },
  {
   "code": "PL-C-014",
@@ -1106,14 +1314,19 @@
    "img/PL-C-014-1.jpg",
    {
     "src": "img/PL-C-014-2.jpg",
-    "cap": "K-Pg boundary 지층의 사진 (North Dakota)"
+    "cap": "K-Pg boundary 지층의 사진 (North Dakota)",
+    "cap_en": "The K-Pg boundary in the field (North Dakota)"
    }
   ],
   "summary": "약 6,600만 년 전 공룡의 시대를 끝낸 대멸종의 순간이 담긴 K-Pg 경계층의 모래입니다.\n소행성 충돌의 증거인 이리듐이 높은 농도로 남아 있는 지구 역사의 결정적 기록입니다.",
   "desc": "이 샘플은 지구 역사에서 가장 극적인 순간 중 하나를 담고 있는 K-Pg(백악기-팔레오기) 경계층의 모래입니다. 약 6,600만 년 전, 중생대 백악기와 신생대 팔레오기 사이의 지층에서 수집된 이 흙과 모래 속에는 지구상에서 공룡을 비롯한 생물종의 약 75%가 사라진 5대 대멸종의 결정적 증거가 숨겨져 있습니다. 지질학적으로 헬크릭 층은 트리케라톱스와 에드몬토사우루스 같은 공룡들이 거닐던 습지 및 범람원 환경의 퇴적물로 이루어져 있습니다. 반면 그 바로 위를 덮는 포트 유니온 층은 대멸종 이후 생존한 포유류와 식물들이 재건해 나간 신생대 팔레오세의 기록입니다. 특히 지층 간의 검은 경계점이 학술적으로 특별한 이유는 일반적인 지층에서 보기 힘든 독특한 성분들이 포함되어 있기 때문입니다. 특히 지구 표면에서는 매우 드물고 우주 운석에 풍부한 희유원소인 이리듐이 비정상적으로 높은 농도로 검출됩니다. 이는 과거 지구를 강타한 거대 소행성 충돌설을 뒷받침하는 가장 강력한 물리적 증거입니다. 이 샘플은 거대한 공룡의 시대를 끝내고 인류를 포함한 포유류가 번성할 수 있도록 지구 환경이 재편된 대격변의 순간을 보여줍니다.",
   "locality": "Hell Creek – Fort Union Fm., North Dakota, USA",
   "size": "",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "Sand from the K-Pg boundary, which records the mass extinction that ended the age of dinosaurs 66 million years ago.\nIt still holds high levels of iridium, evidence of an asteroid impact, a decisive record of Earth's history.",
+   "desc": "This sample is sand from the K-Pg (Cretaceous–Paleogene) boundary, which holds one of the most dramatic moments in Earth's history. Collected from rock between the Mesozoic Cretaceous and the Cenozoic Paleogene, about 66 million years ago, this soil and sand hides decisive evidence of one of the Big Five mass extinctions, which wiped out about 75% of species on Earth, including the dinosaurs. Geologically, the Hell Creek Formation consists of wetland and floodplain sediments where dinosaurs such as Triceratops and Edmontosaurus walked. The Fort Union Formation directly above it records the Paleocene, when surviving mammals and plants rebuilt the world after the extinction. The dark boundary between them is special because it contains components rarely found in ordinary rock. In particular, iridium, a rare element scarce on Earth's surface but abundant in meteorites, is found at abnormally high concentrations. This is the strongest physical evidence for the giant asteroid impact that struck Earth. The sample shows the moment of upheaval that ended the age of giant dinosaurs and reshaped the planet so that mammals, including humans, could flourish."
+  }
  },
  {
   "code": "PL-C-001",
@@ -1130,18 +1343,24 @@
    "img/PL-C-001-2.jpg",
    {
     "src": "img/PL-C-001-3.jpg",
-    "cap": "Green River 채석장"
+    "cap": "Green River 채석장",
+    "cap_en": "Green River quarry"
    },
    {
     "src": "img/PL-C-001-4.jpg",
-    "cap": "발굴된 나이티아 화석"
+    "cap": "발굴된 나이티아 화석",
+    "cap_en": "Excavated Knightia fossils"
    }
   ],
   "summary": "와이오밍주의 주 화석으로 지정될 만큼 상징적인, 세계에서 가장 많이 수집되는 민물 어류 화석입니다.\n호수에서 무리 지어 살다 한꺼번에 묻힌 덕분에 지느러미 가시 하나하나와 비늘 질감까지 생생하게 남았습니다.",
   "desc": "이 화석은 세계에서 가장 많이 수집되는 민물 어류 화석 중 하나이며, 와이오밍주의 주 화석(State Fossil)으로 지정될 만큼 상징성이 높습니다. 나이티아는 현대의 청어나 정어리와 유사한 무리 생활을 하던 물고기였습니다. 호수의 수온 급변이나 산소 부족 등으로 인해 수천 마리가 동시에 죽어 바닥에 쌓인 떼죽음층에서 주로 발견됩니다. 이 덕분에 지느러미의 가시 하나하나와 비늘의 질감이 살아있을 정도로 보존 상태가 매우 뛰어납니다.",
   "locality": "Green River Fm., Wyoming, USA",
   "size": "11.5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "The most collected freshwater fish fossil in the world, iconic enough to be the state fossil of Wyoming.\nThese fish lived in schools and were buried together in a lake, preserving every fin spine and the texture of their scales.",
+   "desc": "This is one of the most collected freshwater fish fossils in the world, iconic enough to be named the State Fossil of Wyoming. Knightia lived in schools much like modern herring and sardines. It is mostly found in mass-mortality layers, where thousands died at once from sudden changes in lake temperature or lack of oxygen and settled on the bottom. As a result, preservation is excellent, down to every fin spine and the texture of the scales."
+  }
  },
  {
   "code": "PL-C-011",
@@ -1161,15 +1380,18 @@
    "img/PL-C-011-5.jpg",
    {
     "src": "img/PL-C-011-6.jpg",
-    "cap": "고래 척추에 박힌 메갈로돈 이빨 화석"
+    "cap": "고래 척추에 박힌 메갈로돈 이빨 화석",
+    "cap_en": "A Megalodon tooth embedded in a whale vertebra"
    },
    {
     "src": "img/PL-C-011-7.jpg",
-    "cap": "인도네시아 메갈로돈 이빨 채석장"
+    "cap": "인도네시아 메갈로돈 이빨 채석장",
+    "cap_en": "A Megalodon tooth quarry in Indonesia"
    },
    {
     "src": "img/PL-C-011-8.jpg",
-    "cap": "메갈로돈 복원도"
+    "cap": "메갈로돈 복원도",
+    "cap_en": "Reconstruction of Megalodon"
    }
   ],
   "summary": "상위 1%에 드는 6.1인치 크기로, 신생대 바다를 지배한 거대 상어 메갈로돈의 이빨입니다.\n가장자리의 정교한 톱날은 고래의 살점을 베어내던 최강 포식자의 흔적을 그대로 보여줍니다.",
@@ -1179,7 +1401,11 @@
   "rest": "무복원",
   "videos": [
    "9lJCCLBspjw"
-  ]
+  ],
+  "en": {
+   "summary": "A 6.1-inch tooth of the giant shark Megalodon, which ruled Cenozoic seas, in the top 1% by size.\nThe fine serrations along its edges show the strongest predator that sliced through whale flesh.",
+   "desc": "This is a 6.1-inch tooth of Megalodon, the giant shark that ruled Cenozoic seas. A tooth this size ranks in the top 1% of Megalodon teeth found worldwide. Megalodon is estimated to have reached 15 to 20 m, more than three times the size of a modern great white shark. Its bite was the strongest of any animal that has ever lived, powerful enough to break the bones of a great whale in one bite. The fine serrations along the edges of its teeth were built for slicing flesh from huge prey. Megalodon bite marks are clearly visible on fossil ribs and vertebrae of ancient whales found around the world. In many cases, as in the photo, a broken Megalodon tooth is even fossilized embedded in whale bone. This is decisive evidence that Megalodon attacked whales with great ferocity."
+  }
  },
  {
   "code": "PL-C-038",
@@ -1195,14 +1421,19 @@
    "img/PL-C-038-1.jpg",
    {
     "src": "img/PL-C-038-2.jpg",
-    "cap": "빈시구에리아 오리엔탈리스(동양앨퉁이) 복원도"
+    "cap": "빈시구에리아 오리엔탈리스(동양앨퉁이) 복원도",
+    "cap_en": "Reconstruction of Vinciguerria orientalis"
    }
   ],
   "summary": "약 1,500만 년 전 깊은 바다였던 포항에서 살았던 작은 심해어입니다.\n배에 늘어선 발광기로 몸을 숨기던 습성은 오늘날의 후손에게도 이어지고 있습니다.",
   "desc": "이 종은 연골어류가 아닌 경골어류(앨퉁이목)에 속하는 소형 심해어류로, 과거 대한민국 포항 지역이 수심 깊은 심해 환경이었음을 증명하는 중요한 지표 화석입니다. 화석의 크기는 대개 3~5 cm 내외로 작지만, 보존 상태가 우수한 경우 척추뼈의 마디와 지느러미 흔적이 정교하게 관찰됩니다. 특히 복부를 따라 일렬로 배열된 작은 발광 기관(Photophores)의 자국이 확인되기도 하는데, 이는 배 부분의 발광기를 사용해 위에서 내려오는 빛의 세기와 자신의 실루엣을 맞추어 포식자의 눈을 속이는 카운터 일루미네이션(Counter-illumination) 전략을 취했음을 시사합니다. 포항에서 발견되는 이 특정 종은 마이오세 이후 멸종하였으나, 빈시구에리아 속의 현생 근연종들은 오늘날에도 전 세계 바다에서 번성하고 있습니다. 이들은 수천만 년 전 조상들과 마찬가지로 낮에는 수심 200~1,000m의 심해에 머물다가, 밤이 되면 먹이인 동물성 플랑크톤을 찾아 수면 근처로 올라오는 수직 이동 생태를 이어가고 있습니다.",
   "locality": "Duho Fm., Pohang, Korea",
   "size": "4.5 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A small deep-sea fish that lived about 15 million years ago in Pohang, then a deep sea.\nIts habit of hiding with rows of light organs on its belly continues in its living relatives today.",
+   "desc": "This species is a small deep-sea bony fish (order Stomiiformes), not a cartilaginous fish, and an important index fossil showing that the Pohang area of Korea was once deep sea. The fossils are small, usually about 3 to 5 cm, but well-preserved specimens show the vertebrae and fin traces in fine detail. Marks of small light organs (photophores) in a row along the belly are sometimes visible, suggesting a counter-illumination strategy in which the fish matched the light from above with its belly lights to hide its silhouette from predators. This particular species from Pohang went extinct after the Miocene, but living relatives in the genus Vinciguerria still thrive in seas around the world. Like their ancestors tens of millions of years ago, they stay at depths of 200 to 1,000 m by day and rise toward the surface at night to feed on zooplankton."
+  }
  },
  {
   "code": "PL-C-047",
@@ -1222,7 +1453,11 @@
   "desc": "이 표본은 경상북도 포항 일대 포항분지의 연일층군에서 나온 게 화석입니다. 회백색 이암에 들어 있으며, 산출층은 두호층으로 추정됩니다. 이 지층은 약 1,500만~2,000만 년 전인 신생대 제3기 마이오세에 쌓였습니다. 동해가 열리며 생긴 바다 밑에 고운 진흙이 천천히 가라앉아 만들어졌습니다. 이곳에서는 물고기, 나뭇잎, 성게, 조개 같은 화석도 함께 나와 우리나라를 대표하는 신생대 화석 산지로 꼽힙니다. 화석에는 둥근 등딱지(갑각)와 좌우로 뻗은 걸음다리, 집게다리의 윤곽이 선명하게 남아 있습니다. 갑각 너비가 1cm 남짓한 작은 개체입니다. 껍데기 성분이 갈색 막처럼 보존되어 주변 암석과 뚜렷하게 구분됩니다. 다리 마디가 흩어지지 않고 제자리에 남아 있다는 것은 게가 죽은 뒤 크게 떠밀려 가지 않고 금세 퇴적물에 덮였다는 뜻입니다. 게 한 마리가 담긴 이 화석은 수천만 년 전 포항 앞바다의 생태계와 동해가 처음 생겨나던 무렵의 환경을 보여 주는 귀한 자료입니다.",
   "locality": "Duho Fm., Pohang, Korea",
   "size": "2.3 × 1.8 cm",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A fossil crab from Pohang that once walked the floor of the East Sea.\nIts leg segments and claws are clearly preserved.",
+   "desc": "This crab comes from the Yeonil Group of the Pohang Basin in North Gyeongsang Province, Korea. It is preserved in gray-white mudstone, probably from the Duho Formation. These rocks were laid down in the Miocene, about 15 to 20 million years ago, as fine mud settled slowly on the floor of the sea that formed when the East Sea opened. The area also yields fish, leaves, sea urchins and clams and is counted among Korea's leading Cenozoic fossil sites. The fossil clearly shows the outline of the round carapace, the walking legs spreading to either side and the claws. It is a small individual, with a carapace just over 1 cm wide. The shell is preserved as a brown film that stands out clearly from the surrounding rock. Leg segments still in place, not scattered, mean that the crab was not swept far after death and was quickly covered by sediment. This single crab is a precious record of the ecosystem off Pohang tens of millions of years ago and of the environment when the East Sea was first forming."
+  }
  },
  {
   "code": "PL-C-028",
@@ -1240,11 +1475,13 @@
    "img/PL-C-028-3.jpg",
    {
     "src": "img/PL-C-028-4.jpg",
-    "cap": "인류의 초기조상 사헬란트로푸스 복원도"
+    "cap": "인류의 초기조상 사헬란트로푸스 복원도",
+    "cap_en": "Reconstruction of Sahelanthropus, an early human relative"
    },
    {
     "src": "img/PL-C-028-5.jpg",
-    "cap": "호모 에렉투스의 두개골에 남은 검치호의 치흔"
+    "cap": "호모 에렉투스의 두개골에 남은 검치호의 치흔",
+    "cap_en": "Saber-toothed cat bite marks on a Homo erectus skull"
    },
    "img/PL-C-028-6.jpg"
   ],
@@ -1256,9 +1493,14 @@
   "videos": [
    {
     "id": "hrD4zy4t-XQ",
-    "cap": "암피마카이로두스 복원도"
+    "cap": "암피마카이로두스 복원도",
+    "cap_en": "Reconstruction of Amphimachairodus"
    }
-  ]
+  ],
+  "en": {
+   "summary": "The skull of a saber-toothed cat that weighed up to 450 kg, the top predator of the Chinese grasslands about 9 million years ago.\nWith curved, serrated canines, this giant hunted ancient horses and even rhinoceroses.",
+   "desc": "This is the skull of a large saber-toothed cat. These cats were the top mammals of the savanna of their time. An evolutionary bridge between primitive forms and the later giant saber-tooths, it is known for its curved, blade-like canines. Fine serrations on the canines were ideal for slicing flesh, and it used powerful neck muscles to open its mouth wide and strike downward. Much larger than a modern lion (about 250 kg), at about 450 kg, it hunted ancient horses, giraffes and rhinoceroses. Notably, its time overlaps with that of Sahelanthropus or Orrorin, close to the common ancestor of humans and chimpanzees, which were just beginning to walk upright and step into the grasslands. For the earliest humans, this giant saber-toothed cat would have been an overwhelming threat to survival."
+  }
  },
  {
   "code": "PL-C-006",
@@ -1275,18 +1517,24 @@
    "img/PL-C-006-2.jpg",
    {
     "src": "img/PL-C-006-3.jpg",
-    "cap": "트라버틴 온천 및 석회암 지대의 전경"
+    "cap": "트라버틴 온천 및 석회암 지대의 전경",
+    "cap_en": "Travertine hot springs and limestone terraces"
    },
    {
     "src": "img/PL-C-006-4.jpg",
-    "cap": "현생 서식 중인 포타몬 게의 사진"
+    "cap": "현생 서식 중인 포타몬 게의 사진",
+    "cap_en": "A living Potamon crab"
    }
   ],
   "summary": "수십만 년 전 온천수의 석회에 순식간에 갇혀, 집게의 돌기까지 입체적으로 남은 민물게입니다.\n오늘날 지중해와 중동의 하천에 사는 게와 거의 같은 모습을 그대로 간직하고 있습니다.",
   "desc": "이 민물게는 오늘날에도 동부 지중해와 중동 지역의 하천 및 호수에서 아직까지도 서식하고 있는 종입니다. 수십만 년 전과 비교해 보아도 갑각의 형태나 다리 마디의 비율이 거의 변하지 않은 것을 알 수 있습니다. 이 화석이 일반적인 암석 속 화석과 달리 입체적이고 정교한 이유는 그 특별한 석회화 과정에 있습니다. 이 게가 발견된 트라버틴은 온천이나 광천수에서 탄산칼슘이 침전되어 형성된 지대입니다. 당시 살던 게들이 갑작스러운 석회 침전물에 갇히며 화석화되었습니다. 게가 죽은 뒤 칼슘 성분이 풍부한 물속에 잠기게 되면, 탄산칼슘 성분이 게의 갑각 표면과 미세한 틈새에 아주 빠르게 달라붙어 굳어집니다. 사체가 부패하여 형태가 일그러지기 전에 석회 성분이 마치 마스크를 씌우듯 겉면을 감싸버리기 때문에 다리의 마디나 집게의 돌기까지 생생하게 보존될 수 있습니다. 주로 석회암 채석장이나 온천 침전물이 층층이 쌓인 절벽 단면에서 발굴되며, 석회암의 밝은 색상과 대비되는 게의 입체적인 형태 덕분에 예술적 가치 또한 매우 높게 평가받습니다.",
   "locality": "Travertine, Denizli Basin, Turkey",
   "size": "6.8 cm (다리 끝 사이)",
-  "rest": "무복원"
+  "rest": "무복원",
+  "en": {
+   "summary": "A freshwater crab trapped in hot-spring lime hundreds of thousands of years ago, preserved in 3D down to the bumps on its claws.\nIt looks almost the same as crabs living in the rivers of the Mediterranean and Middle East today.",
+   "desc": "This freshwater crab is a species that still lives in rivers and lakes of the eastern Mediterranean and the Middle East. Compared with its form hundreds of thousands of years ago, the shape of the carapace and the proportions of the legs have barely changed. Unlike ordinary fossils in rock, this one is three-dimensional and finely detailed because of a special process of calcification. The travertine where it was found forms when calcium carbonate precipitates from hot springs or mineral water. Crabs living there were fossilized when they were suddenly trapped in lime deposits. When a dead crab lay in calcium-rich water, calcium carbonate quickly coated the surface of its shell and filled the tiny gaps. Because the lime encased the body like a mask before it could decay and lose its shape, even the leg joints and the bumps on the claws are vividly preserved. Such fossils are mostly dug from limestone quarries or cliff faces of layered spring deposits, and the three-dimensional crab against the pale limestone is highly valued for its artistic beauty as well."
+  }
  },
  {
   "code": "PL-C-030",
@@ -1304,11 +1552,13 @@
    "img/PL-C-030-3.jpg",
    {
     "src": "img/PL-C-030-4.jpg",
-    "cap": "국내 전곡리에서 발굴된 아슐리안 주먹도끼"
+    "cap": "국내 전곡리에서 발굴된 아슐리안 주먹도끼",
+    "cap_en": "An Acheulean hand axe excavated at Jeongok-ri, Korea"
    },
    {
     "src": "img/PL-C-030-5.jpg",
-    "cap": "이 뗀석기가 발굴된 지역"
+    "cap": "이 뗀석기가 발굴된 지역",
+    "cap_en": "Where this stone tool was found"
    }
   ],
   "summary": "희귀한 녹색 벽옥을 양면으로 다듬어 만든 구석기 시대의 아슐리안 주먹도끼입니다.\n대칭을 이룬 눈물방울 모양에서 수십만 년 전 인류의 지능과 손기술을 엿볼 수 있습니다.",
@@ -1319,9 +1569,14 @@
   "videos": [
    {
     "id": "psz_lDYom2k",
-    "cap": "석기를 제작중인 호모 하이델베르겐시스"
+    "cap": "석기를 제작중인 호모 하이델베르겐시스",
+    "cap_en": "Homo heidelbergensis making stone tools"
    }
-  ]
+  ],
+  "en": {
+   "summary": "An Acheulean hand axe of the Paleolithic, worked on both faces from rare green jasper.\nIts symmetrical teardrop shape reveals the intelligence and skill of humans hundreds of thousands of years ago.",
+   "desc": "This specimen is an Acheulean hand axe, a symbol of human technological evolution. Thought to have been made by Homo heidelbergensis, it was an all-purpose tool, the Swiss Army knife of the Paleolithic. Found in the Sahara of northern Niger, it is notable for being made of rare green jasper. Flakes were removed precisely from both faces to achieve a symmetrical teardrop shape, testifying to the maker's advanced cognitive ability and practiced skill. The once-sharp edges and striking surfaces have been worn smooth by long exposure to wind-blown sand. Because it lay buried in one position for a long time, only the face exposed at the surface took on a distinct color from surrounding minerals, giving it a clear two-tone (bicolor) appearance.\n\nThis hand axe is an important archaeological artifact symbolizing human survival and innovation in the harsh Sahara. Acheulean hand axes like this have also been excavated at Jeongok-ri in Yeoncheon, Gyeonggi Province, Korea. Discovered by an American soldier in 1978, the Jeongok-ri site overturned the Western-centered theory that Asia had no refined Acheulean hand axes and showed the world that human ancestors with advanced intelligence also lived in Asia. While the Jeongok-ri site dates to the Lower Paleolithic, 300,000 to 500,000 years ago, only Upper Paleolithic sites of about 35,000 years ago have been found in Japan. This suggests that the ancestors of the Japanese came from the Korean Peninsula, which was possible because the peninsula and the Japanese archipelago were then connected by land or separated only by a very narrow strait."
+  }
  },
  {
   "code": "PL-C-032",
@@ -1345,8 +1600,13 @@
   "videos": [
    {
     "id": "CoM31Fowgvc",
-    "cap": "털매머드 복원도"
+    "cap": "털매머드 복원도",
+    "cap_en": "Reconstruction of the woolly mammoth"
    }
-  ]
+  ],
+  "en": {
+   "summary": "An upper molar of the woolly mammoth, the giant mammal that symbolizes the Ice Age.\nNot fully turned to stone, it keeps a distinctive texture like hard, aged wood.",
+   "desc": "This is an upper molar of the woolly mammoth, the giant mammal that symbolizes the Ice Age. Woolly mammoths weighed 4 to 6 tonnes, slightly smaller than or similar to the modern African elephant. Their tusks, however, were much longer and more steeply curved than an elephant's, sometimes exceeding 4 m, making them far more imposing. Woolly mammoths went extinct as Homo sapiens, our own species, appeared and spread. Found mainly in the permafrost of Yakutia, Siberia, these fossils have been kept at sub-zero temperatures, so their tissue and structure are still very well preserved after tens of thousands of years. Woolly mammoths grazed on rough steppe grasses and are well known for their thick fat and long hair, adaptations to the cold. Because mammoth teeth are not fully mineralized like typical dinosaur fossils, they have a distinctive feel, closer to hard, aged wood than to ordinary stone."
+  }
  }
 ]
