@@ -966,7 +966,7 @@
   "acq": 1
  },
  {
-  "code": "PL-C-017",
+  "code": "PL-C-017-A",
   "sci": "Dendroolithus sp.",
   "group": "공룡알",
   "era": "Mesozoic",
@@ -994,6 +994,27 @@
    "desc": "These fossilized eggs belong to a hadrosaur. Hadrosaurs ('bulky lizards') were duck-billed plant-eating dinosaurs that laid a dozen or more eggs in a nest. Their eggs are generally close to spherical, in contrast to the elongated oval eggs of theropods, and range from about 10 to 20 cm across depending on the species. The most notable feature is the surface of the eggshell. Tiny bumps are scattered irregularly over it, and they are not decoration but a sophisticated design for the embryo's survival. Between the bumps are countless fine pores through which the embryo breathed and regulated moisture. Because hadrosaurs nested mainly in damp sediment, these pores were crucial in keeping the embryo from suffocating or drying out. Most of the shell is preserved as excavated, and only some fragments have been reattached (repaired).\n\nRock layers that yield hadrosaur eggs often contain nests with dozens of eggs laid at regular intervals. This suggests they bred in large colonies rather than alone. They are thought not to have abandoned their eggs but to have guarded the nest until hatching and brought food to the young until they reached a certain size. The arrangement of the eggs shows signs that the mother placed them carefully so as not to step on them, hinting at a social intelligence closer to that of birds or mammals than to other reptiles."
   },
   "acq": 1
+ },
+ {
+  "code": "PL-C-017-B",
+  "sci": "Dendroolithus sp.",
+  "group": "공룡알",
+  "era": "Mesozoic",
+  "period": "백악기 후기",
+  "ma": 79.9,
+  "age": "~80 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [],
+  "summary": "",
+  "desc": "",
+  "locality": "China (exact locality unknown)",
+  "size": "알 지름 11–11.5 cm",
+  "rest": "",
+  "en": {
+   "summary": "",
+   "desc": ""
+  }
  },
  {
   "code": "PL-C-022",
