@@ -67,7 +67,7 @@
   "period": "오르도비스기 전기",
   "ma": 475,
   "age": "~475 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-021-1.jpg",
@@ -229,7 +229,7 @@
   "period": "데본기 전기",
   "ma": 399,
   "age": "~400 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-029-1.jpg",
@@ -569,7 +569,7 @@
   "period": "쥐라기 후기",
   "ma": 150,
   "age": "~150 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-015-1.jpg",
@@ -658,7 +658,7 @@
   "period": "쥐라기 후기",
   "ma": 150,
   "age": "~150 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-009-1.jpg",
@@ -719,7 +719,7 @@
   "period": "백악기 전기",
   "ma": 120,
   "age": "~120 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-031-1.jpg",
@@ -1647,7 +1647,7 @@
   "period": "플라이스토세 중기 – 현세",
   "ma": 0.79,
   "age": "~790 ka – 현재",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [
    "img/PL-C-006-1.jpg",
