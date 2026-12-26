@@ -918,8 +918,9 @@
   "photos": [
    "img/PL-C-005-1.jpg",
    "img/PL-C-005-2.jpg",
+   "img/PL-C-005-3.jpg",
    {
-    "src": "img/PL-C-005-3.jpg",
+    "src": "img/PL-C-005-R.jpg",
     "cap": "세그노사우루스 복원도",
     "cap_en": "Reconstruction of Segnosaurus"
    }
