@@ -1003,7 +1003,7 @@
   "period": "백악기 후기",
   "ma": 79.9,
   "age": "~80 Ma",
-  "mq": false,
+  "mq": true,
   "gone": false,
   "photos": [],
   "summary": "",
