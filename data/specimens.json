@@ -64,9 +64,9 @@
   "sci": "Ogyginus sp.",
   "group": "삼엽충",
   "era": "Paleozoic",
-  "period": "오르도비스기 중기",
-  "ma": 465,
-  "age": "~465 Ma",
+  "period": "오르도비스기 전기",
+  "ma": 475,
+  "age": "~475 Ma",
   "mq": false,
   "gone": false,
   "photos": [
@@ -222,6 +222,40 @@
   "acq": 3
  },
  {
+  "code": "PL-C-029",
+  "sci": "Metacanthina issoumourensis",
+  "group": "삼엽충",
+  "era": "Paleozoic",
+  "period": "데본기 전기",
+  "ma": 399,
+  "age": "~400 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [
+   "img/PL-C-029-1.jpg",
+   "img/PL-C-029-2.jpg",
+   "img/PL-C-029-3.jpg",
+   "img/PL-C-029-4.jpg",
+   "img/PL-C-029-5.jpg",
+   "img/PL-C-029-6.jpg",
+   {
+    "src": "img/PL-C-029-7.jpg",
+    "cap": "메타칸티나 삼엽충 전신 복원도",
+    "cap_en": "Reconstruction of Metacanthina"
+   }
+  ],
+  "summary": "곤충처럼 수많은 렌즈가 박힌 입체적인 겹눈과 날카로운 가시를 지닌 데본기 삼엽충입니다.\n밝은 모암 위로 검은 외골격을 정교하게 드러낸 모로코 장인의 손길이 돋보이는 표본입니다.",
+  "desc": "모로코산 메타칸티나 삼엽충은 화석 수집가들과 고생물학자들 사이에서 매우 인기가 높고 대중적인 삼엽충 중 하나입니다. 매우 선명하게 보존된 이 소형 삼엽충 화석은 몸 마디마디마다 날카로운 측엽 가시가 튀어나와 있고,  꼬리 부분에도 가시가 발달해 있습니다. 특히, 뒤쪽을 향해 길게 뻗은 볼침을 가지고 있는 것이 특징입니다.\n\n데본기는 어류의 시대였습니다. 턱이 발달한 강력한 포식자(판피어, 표본번호: PL-C-039)들이 등장하자, 삼엽충들은 먹히지 않기 위해 몸을 보호할 갑옷과 가시가 필요했습니다. 이러한 가시는 포식자가 한입에 삼키기 어렵게 만들고, 몸을 둥글게 말았을 때 모든 방향으로 가시가 뻗쳐 완벽한 방어 태세를 갖추도록 해줍니다. 이 삼엽충의 또 다른 신체적 특징은 날카로운 가시와 더불어 입체적인 눈입니다. 곤충의 겹눈처럼 수많은 미세한 렌즈가 박힌 거대하고 입체적인 눈을 가지고 있어 주변의 포식자나 먹이를 정밀하게 감지할 수 있었습니다.\n\n모로코산 메타칸티나가 유명한 또다른 이유는 보존 상태와 정밀한 가공 기술 덕분입니다. 암석 속에 파묻혀 있던 어두운색의 삼엽충 외골격을 투박한 주변 석회암 밖으로 입체적으로 도드라지게 깎아내는 에어 스크라이브 공정을 거치는데, 기술이 뛰어난 모로코 장인들은 가시 하나하나를 공중에 띄우듯 입체적으로 완전히 분리해 내기도 합니다. 모로코산 특유의 밝은 바탕 돌과 검은 외골격의 강한 대비가 아주 멋진 시각적 효과를 줍니다.",
+  "locality": "Ihandar Fm., Alnif, Morocco",
+  "size": "6.6 × 6.4 × 5.1 cm",
+  "rest": "무복원",
+  "en": {
+   "summary": "A Devonian trilobite with sharp spines and insect-like compound eyes packed with lenses.\nMoroccan preparators have freed its dark exoskeleton from the pale matrix with remarkable skill.",
+   "desc": "Metacanthina from Morocco is one of the most popular trilobites among collectors and paleontologists alike. This small, very crisply preserved specimen has sharp pleural spines on every segment and spines on the tail as well. Its long genal spines sweep backward.\n\nThe Devonian was the Age of Fishes. When powerful jawed predators appeared (placoderms, specimen PL-C-039), trilobites needed armor and spines to avoid being eaten. Spines made them hard to swallow whole, and when the body rolled up they pointed in every direction for a complete defense. Besides its spines, this trilobite has prominent eyes. Like the compound eyes of insects, its large raised eyes hold countless tiny lenses that let it detect predators and prey precisely.\n\nMoroccan Metacanthina are also famous for their preservation and fine preparation. The dark exoskeleton is carved out of the surrounding limestone with an air scribe, and the best Moroccan preparators free every spine so that it seems to float in the air. The strong contrast between the pale Moroccan matrix and the black exoskeleton is visually striking."
+  },
+  "acq": 1
+ },
+ {
   "code": "PL-C-004",
   "sci": "Crotalocephalina sp.",
   "group": "삼엽충",
@@ -255,40 +289,6 @@
    "desc": "The head of this fossil is very large and distinctive. The glabella bulges forward, recalling the head of a snake. Small eyes that protrude to the sides gave a wide field of view for watching for predators. Each segment ends in a long, sharp spine. These were not for show but a defense against the powerful new predators of the time, the placoderms (specimen PL-C-039). When the animal rolled up, the spines radiated in every direction like those of a sea urchin. Making itself awkward to bite would have been a real survival advantage."
   },
   "acq": 4
- },
- {
-  "code": "PL-C-029",
-  "sci": "Metacanthina issoumourensis",
-  "group": "삼엽충",
-  "era": "Paleozoic",
-  "period": "데본기 중기",
-  "ma": 390,
-  "age": "~390 Ma",
-  "mq": false,
-  "gone": false,
-  "photos": [
-   "img/PL-C-029-1.jpg",
-   "img/PL-C-029-2.jpg",
-   "img/PL-C-029-3.jpg",
-   "img/PL-C-029-4.jpg",
-   "img/PL-C-029-5.jpg",
-   "img/PL-C-029-6.jpg",
-   {
-    "src": "img/PL-C-029-7.jpg",
-    "cap": "메타칸티나 삼엽충 전신 복원도",
-    "cap_en": "Reconstruction of Metacanthina"
-   }
-  ],
-  "summary": "곤충처럼 수많은 렌즈가 박힌 입체적인 겹눈과 날카로운 가시를 지닌 데본기 삼엽충입니다.\n밝은 모암 위로 검은 외골격을 정교하게 드러낸 모로코 장인의 손길이 돋보이는 표본입니다.",
-  "desc": "모로코산 메타칸티나 삼엽충은 화석 수집가들과 고생물학자들 사이에서 매우 인기가 높고 대중적인 삼엽충 중 하나입니다. 매우 선명하게 보존된 이 소형 삼엽충 화석은 몸 마디마디마다 날카로운 측엽 가시가 튀어나와 있고,  꼬리 부분에도 가시가 발달해 있습니다. 특히, 뒤쪽을 향해 길게 뻗은 볼침을 가지고 있는 것이 특징입니다.\n\n데본기는 어류의 시대였습니다. 턱이 발달한 강력한 포식자(판피어, 표본번호: PL-C-039)들이 등장하자, 삼엽충들은 먹히지 않기 위해 몸을 보호할 갑옷과 가시가 필요했습니다. 이러한 가시는 포식자가 한입에 삼키기 어렵게 만들고, 몸을 둥글게 말았을 때 모든 방향으로 가시가 뻗쳐 완벽한 방어 태세를 갖추도록 해줍니다. 이 삼엽충의 또 다른 신체적 특징은 날카로운 가시와 더불어 입체적인 눈입니다. 곤충의 겹눈처럼 수많은 미세한 렌즈가 박힌 거대하고 입체적인 눈을 가지고 있어 주변의 포식자나 먹이를 정밀하게 감지할 수 있었습니다.\n\n모로코산 메타칸티나가 유명한 또다른 이유는 보존 상태와 정밀한 가공 기술 덕분입니다. 암석 속에 파묻혀 있던 어두운색의 삼엽충 외골격을 투박한 주변 석회암 밖으로 입체적으로 도드라지게 깎아내는 에어 스크라이브 공정을 거치는데, 기술이 뛰어난 모로코 장인들은 가시 하나하나를 공중에 띄우듯 입체적으로 완전히 분리해 내기도 합니다. 모로코산 특유의 밝은 바탕 돌과 검은 외골격의 강한 대비가 아주 멋진 시각적 효과를 줍니다.",
-  "locality": "Ihandar Fm., Alnif, Morocco",
-  "size": "6.6 × 6.4 × 5.1 cm",
-  "rest": "무복원",
-  "en": {
-   "summary": "A Devonian trilobite with sharp spines and insect-like compound eyes packed with lenses.\nMoroccan preparators have freed its dark exoskeleton from the pale matrix with remarkable skill.",
-   "desc": "Metacanthina from Morocco is one of the most popular trilobites among collectors and paleontologists alike. This small, very crisply preserved specimen has sharp pleural spines on every segment and spines on the tail as well. Its long genal spines sweep backward.\n\nThe Devonian was the Age of Fishes. When powerful jawed predators appeared (placoderms, specimen PL-C-039), trilobites needed armor and spines to avoid being eaten. Spines made them hard to swallow whole, and when the body rolled up they pointed in every direction for a complete defense. Besides its spines, this trilobite has prominent eyes. Like the compound eyes of insects, its large raised eyes hold countless tiny lenses that let it detect predators and prey precisely.\n\nMoroccan Metacanthina are also famous for their preservation and fine preparation. The dark exoskeleton is carved out of the surrounding limestone with an air scribe, and the best Moroccan preparators free every spine so that it seems to float in the air. The strong contrast between the pale Moroccan matrix and the black exoskeleton is visually striking."
-  },
-  "acq": 1
  },
  {
   "code": "PL-C-039",
@@ -391,6 +391,49 @@
   "acq": 2
  },
  {
+  "code": "PL-C-007",
+  "sci": "Grallator variabilis",
+  "group": "공룡 발자국",
+  "era": "Mesozoic",
+  "period": "쥐라기 전기",
+  "ma": 200,
+  "age": "~200 Ma",
+  "mq": false,
+  "gone": true,
+  "photos": [
+   "img/PL-C-007-1.jpg",
+   "img/PL-C-007-2.jpg",
+   {
+    "src": "img/PL-C-007-3.jpg",
+    "cap": "프랑스 현지 발굴 현장의 모습",
+    "cap_en": "The excavation site in France"
+   },
+   {
+    "src": "img/PL-C-007-4.jpg",
+    "cap": "양각과 음각 화석을 분리하는 모습",
+    "cap_en": "Splitting the raised cast from the hollow print"
+   },
+   {
+    "src": "img/PL-C-007-5.jpg",
+    "cap": "프랑스 얕은 해안가를 걷고 있는 수각류 복원도",
+    "cap_en": "A theropod walking a shallow French shore (reconstruction)"
+   }
+  ],
+  "summary": "약 2억 년 전 프랑스 해안의 진흙을 걸어간 소형 육식공룡의 발자국입니다.\n발자국 모양이 도장처럼 볼록하게 튀어나온 양각 형태로 보존된 귀한 표본입니다.",
+  "desc": "Grallator(그랄라토르)는 실제 공룡의 골격 명칭이 아닌, 발자국 화석에 붙여지는 생흔 화석의 이름입니다. 약 2억 년 전, 초기 쥐라기 프랑스 랑그도크 루시용 지역의 해안가 진흙 위를 경쾌하게 걸어갔던 소형 수각류 공룡의 흔적입니다. 세 개의 발가락이 길게 뻗은 삼지창 형태로, 가운데 발가락이 가장 길게 돌출된 것이 특징입니다. 주로 코엘로피시스(Coelophysis)나 딜로포사우루스(Dilophosaurus) 계열의 초기 수각류로 추정됩니다. 몸길이는 약 2~3 m 정도로 날렵했으며, 두 발로 빠르게 이동하는 포식자였습니다. 프랑스의 돌로마이트(Dolomitic) 형성층에서 발견된 이 화석은 당시 유럽이 거대한 대륙이 아닌, 여러 섬으로 이루어진 온난한 아열대 해안 환경이었음을 증명합니다. 탄산염암이 풍부한 이 지층은 당시 이곳이 얕은 바다와 연결된 석호나 조간대였음을 말해줍니다. 발자국 사이의 간격을 통해 공룡의 이동 속도와 보폭을 계산할 수 있어, 뼈 화석만으로는 알 수 없는 살아있는 공룡의 동역학을 보여주는 소중한 기록입니다.\n\n이 화석의 특징은 양각(陽刻) 형태를 띠고 있습니다. 보통 발자국은 땅이 움푹 들어간 '음각'으로 찍히지만, 그 위로 새로운 퇴적물이 쌓여 굳은 뒤 지각 변동으로 원래의 바닥층이 떨어져 나가면, 마치 도장을 찍은 듯 발자국 모양이 볼록하게 튀어나온 캐스트(Cast) 형태가 됩니다. 이는 당시의 퇴적 환경이 매우 세밀했음을 시사하며, 발가락의 마디나 발톱 자국까지 선명하게 보존될 수 있게 합니다.  동일 크기 음각 화석보다 10~20% 정도 더 높은 가격을 인정받습니다. 몇 년 전 까지만 해도 유럽 현지 발굴품이 수집가들 사이에서 종종 유통되었으나, 최근에는 구하기가 매우 어려워진(희귀한) 화석입니다. 프랑스를 비롯한 유럽 각국이 자국 내 자연유산 및 화석 유출에 대한 법적 규제를 대폭 강화했고, 국제적으로도 화석 불법 거래 단속이 엄격해졌기 때문입니다. 현재 시중에 나와 있는 수각류 발자국은 과거에 합법적으로 채집되어 개인 소장가나 박물관 사이에서만 제한적으로 거래되는 귀한 소장품입니다.",
+  "locality": "Dolomitic Fm., Languedoc-Roussillon, France",
+  "size": "모암 15.7 × 15.2 × 1.3 cm",
+  "rest": "무복원",
+  "videos": [
+   "sEtT8lfZRnc"
+  ],
+  "en": {
+   "summary": "The footprint of a small meat-eating dinosaur that walked across French coastal mud 200 million years ago.\nA prized specimen preserved in raised relief, like the impression of a stamp.",
+   "desc": "Grallator is not the name of a dinosaur skeleton but an ichnotaxon, a name given to fossil footprints. This track was left about 200 million years ago, in the Early Jurassic, by a small theropod walking briskly across coastal mud in Languedoc-Roussillon, France. It has three long toes in a trident shape, with the middle toe projecting farthest. The trackmaker is thought to be an early theropod related to Coelophysis or Dilophosaurus, a slender two-legged predator about 2 to 3 m long. Found in French dolomitic strata, the fossil shows that Europe was then not one great landmass but a warm, subtropical coast of many islands. The carbonate-rich rock indicates a lagoon or tidal flat connected to a shallow sea. The spacing between footprints lets us calculate the speed and stride of the animal, a precious record of how living dinosaurs moved that bones alone cannot give.\n\nThis fossil is preserved in raised relief. Footprints are usually pressed into the ground as hollows, but when new sediment fills them, hardens and the original layer later breaks away, the print stands out as a cast, like the impression of a stamp. This points to a very fine-grained depositional setting and allows details such as toe pads and claw marks to be preserved. Raised casts are valued about 10 to 20% higher than hollow prints of the same size. Until a few years ago European finds circulated among collectors from time to time, but they have recently become very hard to obtain. France and other European countries have greatly tightened laws on the export of natural heritage and fossils, and international enforcement against illegal fossil trading has become stricter. The theropod tracks on the market today are rare pieces collected legally in the past and traded only in limited numbers among private collectors and museums."
+  },
+  "acq": 3
+ },
+ {
   "code": "PL-C-002",
   "sci": "Promicroceras planicosta",
   "group": "암모나이트",
@@ -415,49 +458,6 @@
    "desc": "This is a small ammonite that swam the shallow seas of the Mesozoic Tethys. Found mainly on the Jurassic Coast of Dorset, England, the species is a standard index fossil that shows an early stage in ammonite evolution. At about 1 to 3 cm across, it controlled its buoyancy like a modern nautilus by filling the chambers of its shell with gas. The shell bears broad, flat ribs that run outward from the center, which protected the body against water pressure and helped control drag. In this specimen the spiral is preserved undistorted right to the center, so its growth can be studied closely. Because these ammonites lived in groups, they are often found jumbled together rather than alone, and this specimen also shows a clear trace of a second individual pressed against the underside of the main one. That trace is good evidence that the two overlapped when the sediment was laid down, or were swept into a small space by currents after death and buried together."
   },
   "acq": 1
- },
- {
-  "code": "PL-C-007",
-  "sci": "Grallator variabilis",
-  "group": "공룡 발자국",
-  "era": "Mesozoic",
-  "period": "쥐라기 전기",
-  "ma": 180,
-  "age": "~180 Ma",
-  "mq": false,
-  "gone": true,
-  "photos": [
-   "img/PL-C-007-1.jpg",
-   "img/PL-C-007-2.jpg",
-   {
-    "src": "img/PL-C-007-3.jpg",
-    "cap": "프랑스 현지 발굴 현장의 모습",
-    "cap_en": "The excavation site in France"
-   },
-   {
-    "src": "img/PL-C-007-4.jpg",
-    "cap": "양각과 음각 화석을 분리하는 모습",
-    "cap_en": "Splitting the raised cast from the hollow print"
-   },
-   {
-    "src": "img/PL-C-007-5.jpg",
-    "cap": "프랑스 얕은 해안가를 걷고 있는 수각류 복원도",
-    "cap_en": "A theropod walking a shallow French shore (reconstruction)"
-   }
-  ],
-  "summary": "약 1억 8천만 년 전 프랑스 해안의 진흙을 걸어간 소형 육식공룡의 발자국입니다.\n발자국 모양이 도장처럼 볼록하게 튀어나온 양각 형태로 보존된 귀한 표본입니다.",
-  "desc": "Grallator(그랄라토르)는 실제 공룡의 골격 명칭이 아닌, 발자국 화석에 붙여지는 생흔 화석의 이름입니다. 약 1억 8천만 년 전, 초기 쥐라기 프랑스 랑그도크 루시용 지역의 해안가 진흙 위를 경쾌하게 걸어갔던 소형 수각류 공룡의 흔적입니다. 세 개의 발가락이 길게 뻗은 삼지창 형태로, 가운데 발가락이 가장 길게 돌출된 것이 특징입니다. 주로 코엘로피시스(Coelophysis)나 딜로포사우루스(Dilophosaurus) 계열의 초기 수각류로 추정됩니다. 몸길이는 약 2~3 m 정도로 날렵했으며, 두 발로 빠르게 이동하는 포식자였습니다. 프랑스의 돌로마이트(Dolomitic) 형성층에서 발견된 이 화석은 당시 유럽이 거대한 대륙이 아닌, 여러 섬으로 이루어진 온난한 아열대 해안 환경이었음을 증명합니다. 탄산염암이 풍부한 이 지층은 당시 이곳이 얕은 바다와 연결된 석호나 조간대였음을 말해줍니다. 발자국 사이의 간격을 통해 공룡의 이동 속도와 보폭을 계산할 수 있어, 뼈 화석만으로는 알 수 없는 살아있는 공룡의 동역학을 보여주는 소중한 기록입니다.\n\n이 화석의 특징은 양각(陽刻) 형태를 띠고 있습니다. 보통 발자국은 땅이 움푹 들어간 '음각'으로 찍히지만, 그 위로 새로운 퇴적물이 쌓여 굳은 뒤 지각 변동으로 원래의 바닥층이 떨어져 나가면, 마치 도장을 찍은 듯 발자국 모양이 볼록하게 튀어나온 캐스트(Cast) 형태가 됩니다. 이는 당시의 퇴적 환경이 매우 세밀했음을 시사하며, 발가락의 마디나 발톱 자국까지 선명하게 보존될 수 있게 합니다.  동일 크기 음각 화석보다 10~20% 정도 더 높은 가격을 인정받습니다. 몇 년 전 까지만 해도 유럽 현지 발굴품이 수집가들 사이에서 종종 유통되었으나, 최근에는 구하기가 매우 어려워진(희귀한) 화석입니다. 프랑스를 비롯한 유럽 각국이 자국 내 자연유산 및 화석 유출에 대한 법적 규제를 대폭 강화했고, 국제적으로도 화석 불법 거래 단속이 엄격해졌기 때문입니다. 현재 시중에 나와 있는 수각류 발자국은 과거에 합법적으로 채집되어 개인 소장가나 박물관 사이에서만 제한적으로 거래되는 귀한 소장품입니다.",
-  "locality": "Dolomitic Fm., Languedoc-Roussillon, France",
-  "size": "모암 15.7 × 15.2 × 1.3 cm",
-  "rest": "무복원",
-  "videos": [
-   "sEtT8lfZRnc"
-  ],
-  "en": {
-   "summary": "The footprint of a small meat-eating dinosaur that walked across French coastal mud 180 million years ago.\nA prized specimen preserved in raised relief, like the impression of a stamp.",
-   "desc": "Grallator is not the name of a dinosaur skeleton but an ichnotaxon, a name given to fossil footprints. This track was left about 180 million years ago, in the Early Jurassic, by a small theropod walking briskly across coastal mud in Languedoc-Roussillon, France. It has three long toes in a trident shape, with the middle toe projecting farthest. The trackmaker is thought to be an early theropod related to Coelophysis or Dilophosaurus, a slender two-legged predator about 2 to 3 m long. Found in French dolomitic strata, the fossil shows that Europe was then not one great landmass but a warm, subtropical coast of many islands. The carbonate-rich rock indicates a lagoon or tidal flat connected to a shallow sea. The spacing between footprints lets us calculate the speed and stride of the animal, a precious record of how living dinosaurs moved that bones alone cannot give.\n\nThis fossil is preserved in raised relief. Footprints are usually pressed into the ground as hollows, but when new sediment fills them, hardens and the original layer later breaks away, the print stands out as a cast, like the impression of a stamp. This points to a very fine-grained depositional setting and allows details such as toe pads and claw marks to be preserved. Raised casts are valued about 10 to 20% higher than hollow prints of the same size. Until a few years ago European finds circulated among collectors from time to time, but they have recently become very hard to obtain. France and other European countries have greatly tightened laws on the export of natural heritage and fossils, and international enforcement against illegal fossil trading has become stricter. The theropod tracks on the market today are rare pieces collected legally in the past and traded only in limited numbers among private collectors and museums."
-  },
-  "acq": 3
  },
  {
   "code": "PL-C-016",
