@@ -460,6 +460,29 @@
   "acq": 1
  },
  {
+  "code": "PL-C-049",
+  "sci": "Dactylioceras sp.",
+  "group": "암모나이트",
+  "era": "Mesozoic",
+  "period": "쥐라기 전기",
+  "ma": 180.5,
+  "age": "~180 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [
+   "img/PL-C-049-1.jpg"
+  ],
+  "summary": "",
+  "desc": "",
+  "locality": "Whitby Mudstone Fm., Whitby, Yorkshire, England",
+  "size": "",
+  "rest": "",
+  "en": {
+   "summary": "",
+   "desc": ""
+  }
+ },
+ {
   "code": "PL-C-016",
   "sci": "Dactylioceras athleticum",
   "group": "암모나이트",
