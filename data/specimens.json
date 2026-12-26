@@ -1025,27 +1025,6 @@
   "acq": 1
  },
  {
-  "code": "PL-C-017-B",
-  "sci": "Dendroolithus sp.",
-  "group": "공룡알",
-  "era": "Mesozoic",
-  "period": "백악기 후기",
-  "ma": 79.9,
-  "age": "~80 Ma",
-  "mq": true,
-  "gone": false,
-  "photos": [],
-  "summary": "",
-  "desc": "",
-  "locality": "China (exact locality unknown)",
-  "size": "알 지름 11–11.5 cm",
-  "rest": "무복원",
-  "en": {
-   "summary": "",
-   "desc": ""
-  }
- },
- {
   "code": "PL-C-018",
   "sci": "Placenticeras meeki",
   "group": "암모나이트",
@@ -1172,6 +1151,27 @@
    "desc": "Halisaurus was a member of the Mosasauridae that swam the seas at the end of the Cretaceous, in the same family as the giant predator Mosasaurus. Unlike Mosasaurus, which dominated its ecosystem through sheer size, Halisaurus was a small to medium predator about 3 to 4 m long. The biggest difference was body shape and agility. If the bulky Mosasaurus overpowered prey with strength, Halisaurus had a more flexible, nimble body and was a 'sea chaser' that darted among narrow reefs and shallow waters hunting small fish and squid.\n\nThe archive's specimen is a lower jaw that shows Halisaurus's powerful bite. Its rarity is heightened by its natural state, with no restoration or alteration. Many mosasaur fossils on the market are built up with plaster or mixed with bones from other individuals for display, but this specimen keeps the texture of the jaw bone and the row of teeth set at the roots exactly as excavated."
   },
   "acq": 1
+ },
+ {
+  "code": "PL-C-017-B",
+  "sci": "Dendroolithus sp.",
+  "group": "공룡알",
+  "era": "Mesozoic",
+  "period": "백악기 후기",
+  "ma": 69.1,
+  "age": "~69 Ma",
+  "mq": true,
+  "gone": false,
+  "photos": [],
+  "summary": "",
+  "desc": "",
+  "locality": "Nanxiong Fm., Ganzhou, China",
+  "size": "알 지름 11–11.5 cm",
+  "rest": "무복원",
+  "en": {
+   "summary": "",
+   "desc": ""
+  }
  },
  {
   "code": "PL-C-044",
