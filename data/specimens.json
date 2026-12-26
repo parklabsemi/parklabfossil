@@ -615,7 +615,8 @@
   "en": {
    "summary": "A tooth of Allosaurus, which ruled North America about 150 million years ago.\nIt is still set in the rock it was excavated from, giving a vivid sense of the dig site.",
    "desc": "This is a tooth of Allosaurus, the 'lion of terror' that ruled North America about 150 million years ago in the Late Jurassic. The archive's specimen is a large tooth of 2 inches (about 5 cm), preserved without restoration and still set naturally in the matrix it was excavated from, as if time had stopped. The black fragments around the tooth are thought to be Allosaurus bone. Allosaurus was a top Jurassic predator 8.5 to 12 m long and weighing up to about 2.5 tonnes, and a 2-inch tooth reflects the power of an adult that hunted giant sauropods and Stegosaurus. Many people assume all meat-eating dinosaur teeth are blade-like, but while the Cretaceous Tyrannosaurus had thick, banana-shaped teeth for crushing bone, Allosaurus had almond-shaped, dagger-like teeth built to pierce deep through hide and tear away flesh."
-  }
+  },
+  "acq": 3
  },
  {
   "code": "PL-C-009",
@@ -1111,7 +1112,8 @@
   "en": {
    "summary": "Cairanoolithus, a Cretaceous dinosaur egg found in vineyard strata in southern France.\nThought to be the egg of a small armored dinosaur, its shell remains just as it was excavated.",
    "desc": "This unrestored dinosaur egg was found in vineyard strata in Languedoc-Roussillon, southern France. The area is one of Europe's great Cretaceous dinosaur nesting grounds and mostly yields large numbers of round titanosaur (sauropod) eggs. This specimen, Cairanoolithus, is different. It is found far less often than sauropod eggs, and its unusual shape led early researchers to mistake it for the egg of a large bird or an unclassified reptile, which gives it high scientific value. Its shell has not been reattached after excavation but is preserved whole, just as it was found.\n\nShape and anatomy: the most notable feature of this specimen is its asymmetrical oval shape. This contrasts completely with sauropod eggs, which are close to the shape of a soccer ball, and is read as an adaptation to the biology of laying and to the nest environment. The shell surface is covered with fine nodes arranged densely and evenly. This delicate texture can be seen under magnification, and the shell is very sturdy at about 2 to 3 mm thick. Its pores and nodes show a design optimized for the breathing of the embryo inside.\n\nRecent paleontological research and microstructure analysis suggest the egg belonged not to a giant sauropod but to the ankylosaur Struthiosaurus. Struthiosaurus was an armored dinosaur covered in hard bony plates, and on the many islands of Europe at the time it underwent island dwarfism and stayed relatively small (about 2 to 3 m). The egg of this ankylosaur, which held its own niche and bred among giant sauropods, is a precious clue to the complex dinosaur ecosystem and evolution of Europe at the time."
-  }
+  },
+  "acq": 2
  },
  {
   "code": "PL-C-013",
