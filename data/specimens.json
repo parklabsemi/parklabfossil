@@ -996,27 +996,6 @@
   "acq": 1
  },
  {
-  "code": "PL-C-017-B",
-  "sci": "Dendroolithus sp.",
-  "group": "공룡알",
-  "era": "Mesozoic",
-  "period": "백악기 후기",
-  "ma": 79.9,
-  "age": "~80 Ma",
-  "mq": true,
-  "gone": false,
-  "photos": [],
-  "summary": "",
-  "desc": "",
-  "locality": "China (exact locality unknown)",
-  "size": "알 지름 11–11.5 cm",
-  "rest": "무복원",
-  "en": {
-   "summary": "",
-   "desc": ""
-  }
- },
- {
   "code": "PL-C-022",
   "sci": "Macroelongatoolithus sp.",
   "group": "공룡알",
@@ -1044,6 +1023,27 @@
    "desc": "This is an egg of Gigantoraptor, a giant theropod that ruled Asia in the Late Cretaceous, about 80 million years ago. Its name means 'giant plunderer,' but it looked far more like a giant bird than a fearsome predator. About 8 m long and weighing 2 tonnes, it had a long neck and legs like an ostrich and was probably covered in showy feathers. Instead of teeth it had a strong beak. It may have cracked hard eggs or fruit, or eaten small animals and plants. Despite its size, its long hind legs let it run quite fast. Its discovery in China in 2005 shocked scientists. It overturned the common idea that dinosaurs shrank as they evolved toward birds and proved that bird-like dinosaurs could grow huge. Although it could not fly, it shows a unique peak of evolution, a dinosaur with a beak and feathers."
   },
   "acq": 1
+ },
+ {
+  "code": "PL-C-017-B",
+  "sci": "Dendroolithus sp.",
+  "group": "공룡알",
+  "era": "Mesozoic",
+  "period": "백악기 후기",
+  "ma": 79.9,
+  "age": "~80 Ma",
+  "mq": true,
+  "gone": false,
+  "photos": [],
+  "summary": "",
+  "desc": "",
+  "locality": "China (exact locality unknown)",
+  "size": "알 지름 11–11.5 cm",
+  "rest": "무복원",
+  "en": {
+   "summary": "",
+   "desc": ""
+  }
  },
  {
   "code": "PL-C-018",
@@ -1261,6 +1261,27 @@
   "en": {
    "summary": "A Tyrannosaurus rex skull replica. Made at 1:4 scale by combining the famous T. rex specimens 'Sue' and 'Stan.'",
    "desc": "Tyrannosaurus rex was a large carnivorous dinosaur that lived in western North America at the end of the Cretaceous, from about 68 to 66 million years ago. Its genus name means 'tyrant lizard,' and rex is Latin for 'king.' North America was then divided by a shallow sea, and Tyrannosaurus lived on the western island continent of Laramidia. The largest individual found so far is estimated at about 12 m long, 4 m tall at the hips and 10 tonnes. The largest skull is over 1.5 m long, and it is thought to have had the strongest bite of any land animal. Its thick, banana-sized teeth crushed even the bones of its prey, mainly large herbivores such as Triceratops and Edmontosaurus. Tyrannosaurus was among the last dinosaurs to survive until the asteroid impact wiped out the non-avian dinosaurs, and it stands for the final scene of the age of dinosaurs.\n\nThis skull is a 1:4 scale replica made by combining scan data from real Tyrannosaurus specimens, including 'Sue' and 'Stan.' At 51 cm long, it corresponds to a giant skull of about 2 m at full size. Real teeth were scanned many times to reproduce even the serrations on their edges, and every surface was hand-painted to capture the texture and color of a fossil. It is finished with the lacquer used on violins, and a German hardwood base and brass fittings add the feel of a classic museum display. The lower jaw can be adjusted with brass screws to show the mouth open or closed. A real Tyrannosaurus fossil is so rare that it sells for tens of millions of dollars, but this replica captures the exact form of real specimens and lets you feel the presence of the Cretaceous's greatest predator up close."
+  }
+ },
+ {
+  "code": "PL-C-048",
+  "sci": "Tyrannosauridae indet.",
+  "group": "공룡",
+  "era": "Mesozoic",
+  "period": "백악기 후기",
+  "ma": 66.55,
+  "age": "~66 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [],
+  "summary": "",
+  "desc": "",
+  "locality": "Hell Creek Fm., USA",
+  "size": "남은 길이 2.5 cm, 좁은 단면 폭 1.1 cm",
+  "rest": "",
+  "en": {
+   "summary": "",
+   "desc": ""
   }
  },
  {
