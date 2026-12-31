@@ -206,6 +206,70 @@
   "acq": 4
  },
  {
+  "code": "PL-G-006",
+  "sci": "Acanthopyge sp.",
+  "group": "삼엽충",
+  "era": "Paleozoic",
+  "period": "데본기 중기",
+  "ma": 390,
+  "age": "~390 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [
+   "img/PL-G-006-1.jpg",
+   "img/PL-G-006-2.jpg"
+  ],
+  "summary": "몸 전체에 긴 가시를 두른 데본기 삼엽충 아칸토피게입니다. 부채처럼 펼쳐진 꼬리에서 굵은 가시가 뻗어 나온 모습이 특징입니다.",
+  "desc": "아칸토피게(Acanthopyge)는 고생대 데본기 바다에 살던 삼엽충으로, 가시와 돌기가 발달한 리카스목(Lichida)에 속합니다. 이름은 그리스어로 가시를 뜻하는 '아칸타(akantha)'와 엉덩이를 뜻하는 '피게(pyge)'에서 온 것으로, 가시 돋친 꼬리를 그대로 나타냅니다. 이 표본에서도 머리 양쪽의 볼가시와 가슴 마디마다 뻗은 가는 가시, 넓은 꼬리에서 갈라져 나온 굵은 가시를 볼 수 있습니다. 머리 가운데는 둥글게 부풀어 있고, 꼬리 표면은 작은 돌기로 덮여 있습니다. 데본기에는 턱을 가진 물고기가 크게 번성했습니다. 이런 가시는 포식자가 쉽게 삼키지 못하게 하는 방어 수단이었을 것으로 추정됩니다. 산지인 모로코 남동부의 안티아틀라스 산맥은 데본기 삼엽충이 다양하게 나오는 곳으로 세계적으로 유명합니다. 단단한 암석에 묻힌 가는 가시를 드러내려면 주변의 돌을 조금씩 깎아 내는 세밀한 작업이 필요합니다.",
+  "owner": "조O준님 소유 · 사진 제공(2026.12.31)",
+  "owner_en": "Owned by O-Jun Jo · Photos provided December 31, 2026",
+  "locality": "Boulachrhal, Morocco",
+  "size": "7.5 cm",
+  "rest": "",
+  "videos": [],
+  "en": {
+   "summary": "Acanthopyge, a Devonian trilobite bristling with long spines. Its most striking feature is the broad, fan-like tail with stout spines radiating from it.",
+   "desc": "Acanthopyge was a trilobite of the Devonian seas and belongs to the Lichida, an order known for spines and tubercles. The name comes from the Greek akantha, thorn, and pyge, rump, a direct description of its spiny tail. This specimen shows the genal spines on both sides of the head, a slender spine extending from each thoracic segment, and stout spines branching from the broad tail. The center of the head is swollen and rounded, and the surface of the tail is covered with small tubercles. Jawed fishes flourished in the Devonian, and spines like these probably made the animal difficult for a predator to swallow. The Anti-Atlas Mountains of southeastern Morocco, where this specimen comes from, are world famous for their variety of Devonian trilobites. Exposing such thin spines in hard rock takes painstaking work, removing the surrounding stone little by little."
+  },
+  "hd": [
+   "PL-G-006-1",
+   "PL-G-006-2"
+  ],
+  "size_en": "7.5 cm"
+ },
+ {
+  "code": "PL-G-007",
+  "sci": "Harpes sp.",
+  "group": "삼엽충",
+  "era": "Paleozoic",
+  "period": "데본기 중기",
+  "ma": 390,
+  "age": "~390 Ma",
+  "mq": false,
+  "gone": false,
+  "photos": [
+   "img/PL-G-007-1.jpg",
+   "img/PL-G-007-2.jpg"
+  ],
+  "summary": "넓은 챙을 두른 듯한 머리가 돋보이는 데본기 삼엽충 하르페스입니다. 챙에는 작은 구멍들이 촘촘히 나 있습니다.",
+  "desc": "하르페스(Harpes)는 말굽 모양의 넓은 챙이 머리를 둘러싼 독특한 삼엽충입니다. 챙은 머리 양옆을 지나 몸통 뒤쪽까지 길게 뻗으며, 이 표본에서도 그 표면에 촘촘히 난 작은 구멍들을 볼 수 있습니다. 챙의 쓰임새는 아직 분명하지 않습니다. 무른 바닥에서 몸이 가라앉지 않게 받쳐 주었다는 견해와, 바닥의 진흙을 일으켜 먹이를 걸러 먹는 데 쓰였다는 견해 등이 있습니다. 눈도 특별합니다. 많은 삼엽충이 수많은 렌즈로 이루어진 겹눈을 지닌 것과 달리, 하르페스의 눈은 머리 위로 솟은 작은 혹처럼 생겼고 한쪽에 렌즈가 두 개뿐입니다. 가슴은 좁은 마디가 여럿 이어져 있습니다. 모로코 안티아틀라스 산맥의 표본은 오랫동안 '하르페스 페라디아투스(Harpes perradiatus)'라는 이름으로 불렸지만, 2024년 연구에서 그 이름이 서로 다른 여러 종에 잘못 쓰여 왔다는 사실이 밝혀졌습니다. 그래서 이 표본의 종은 정하지 않았습니다.",
+  "owner": "조O준님 소유 · 사진 제공(2026.12.31)",
+  "owner_en": "Owned by O-Jun Jo · Photos provided December 31, 2026",
+  "locality": "Alnif, Morocco",
+  "size": "4.5 cm",
+  "rest": "",
+  "videos": [],
+  "en": {
+   "summary": "Harpes, a Devonian trilobite whose head is framed by a broad brim. The brim is densely covered with tiny pits.",
+   "desc": "Harpes is a distinctive trilobite whose head is surrounded by a broad, horseshoe-shaped brim. The brim passes along the sides of the head and extends far back beside the body, and the tiny pits that densely cover it can be seen in this specimen. Its purpose is still uncertain. Some suggest that it kept the animal from sinking into soft sediment, others that it helped the animal stir up mud and filter out food. The eyes are unusual too. While many trilobites had compound eyes made up of numerous lenses, those of Harpes are small knobs raised above the head, with only two lenses each. The thorax is made up of many narrow segments. Specimens from the Anti-Atlas Mountains of Morocco were long called Harpes perradiatus, but a 2024 study showed that the name had been misapplied to several different species. The species of this specimen is therefore left open."
+  },
+  "hd": [
+   "PL-G-007-1",
+   "PL-G-007-2"
+  ],
+  "size_en": "4.5 cm"
+ },
+ {
   "code": "PL-C-039",
   "sci": "Enseosteus marocensis",
   "group": "판피어",
